@@ -171,6 +171,9 @@ ol.five li{counter-increment:f;position:relative;background:var(--card);border:1
 ol.five li::before{content:counter(f);position:absolute;left:12px;top:11px;width:28px;height:28px;border-radius:50%;background:var(--film);color:var(--paper);font-weight:800;display:grid;place-items:center;font-size:14px}
 .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
 @media(max-width:600px){.ik{table-layout:fixed}.ik th:nth-child(1){width:44%}.ik th:nth-child(3){width:22%}.ik td,.ik th{padding:8px 6px;overflow-wrap:anywhere}.ik td:nth-child(3){white-space:normal;font-size:13px}}
+.sup{margin-top:12px;border:1px solid var(--line);border-radius:12px;padding:12px 16px;background:var(--bg)}
+.sup .lbl{font-size:13.5px;color:var(--mut)}.sup ul{list-style:none;padding:0;margin:6px 0;display:flex;flex-wrap:wrap;gap:8px}
+.sup li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-weight:600;font-size:15px}.sup p{margin:4px 0 0;font-size:14.5px}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -616,6 +619,11 @@ ol.five li::before{content:counter(f);position:absolute;left:12px;top:11px;width
         <div class="num" id="iban-num">TR15 0006 4000 0013 6211 7528 62</div>
         <div class="row"><span>Alıcı: <b>Toprak Eren Geçim</b></span><button class="btn solid" type="button" id="iban-copy">IBAN'ı kopyala</button></div>
       </div>
+      <div class="sup" aria-label="Destek olanlar">
+        <div class="lbl">Destek olanlar ☕</div>
+        <ul id="supList"><li>Yiğit Aras Sevilmiş</li></ul>
+        <p>Destek olan herkese çok teşekkürler 🙏</p>
+      </div>
     </div>
   </div>
 </div></section>
@@ -741,7 +749,7 @@ render();
 
 $$('.galw').forEach(w=>{const g=w.querySelector('.gal'),st=d=>g.scrollBy({left:d*(g.querySelector('figure').offsetWidth+12),behavior:'smooth'});w.querySelector('.gp')?.addEventListener('click',()=>st(-1));w.querySelector('.gn')?.addEventListener('click',()=>st(1));g.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();st(1)}if(e.key==='ArrowLeft'){e.preventDefault();st(-1)}})});
 /* iban hatırlatıcı */
-const nag=$('#nag'),MSG=["Toprak bu föyü gecelerini verip hazırladı. Bir çay parası atarsan çok mutlu olur.","Bir haftayı daha bitirdin, helal! Föy işine yaradıysa küçük bir kahve ısmarlamaya ne dersin?","Soruları çözerken aklına gelsin: bu föy ücretsiz ama emek bedava değil kanka. ☕","Vize stresi var, Toprak'ın da çay ihtiyacı. İkisini birden çözebilirsin.","Buraya kadar geldiysen föy işe yarıyor demektir. Bir çay, bir simit, ne gönlünden koparsa!"];
+const nag=$('#nag'),MSG=["Toprak bu föyü gecelerini verip hazırladı. Bir çay parası atarsan çok mutlu olur.","Yiğit Aras Sevilmiş destek oldu, çok teşekkürler! ☕ Föy işine yaradıysa sen de katılmak ister misin?","Bir haftayı daha bitirdin, helal! Föy işine yaradıysa küçük bir kahve ısmarlamaya ne dersin?","Soruları çözerken aklına gelsin: bu föy ücretsiz ama emek bedava değil kanka. ☕","Vize stresi var, Toprak'ın da çay ihtiyacı. İkisini birden çözebilirsin.","Buraya kadar geldiysen föy işe yarıyor demektir. Bir çay, bir simit, ne gönlünden koparsa!"];
 let lastNag=0,mi=0,seen=new Set(),answered=0;
 function showNag(force){const now=Date.now();if(!force&&now-lastNag<45000)return;if(document.querySelector('#destek').getBoundingClientRect().top<innerHeight)return;lastNag=now;$('#nagP').textContent=MSG[mi++%MSG.length];nag.hidden=false;requestAnimationFrame(()=>nag.classList.add('on'))}
 function hideNag(){nag.classList.remove('on');setTimeout(()=>{nag.hidden=true},400);lastNag=Date.now()}
