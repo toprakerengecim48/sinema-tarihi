@@ -157,6 +157,10 @@ footer{padding-bottom:110px}
 @media (prefers-reduced-motion:reduce){.nag{transition:none}}
 .fc .f{overflow-wrap:anywhere;hyphens:auto;border:1px solid #2c2c2f}
 @media(max-width:420px){.fc .f{font-size:15px}.nag{grid-template-columns:40px minmax(0,1fr);padding:12px;gap:10px}.nag img{width:40px;height:40px}.nag p{font-size:13.5px}.nag .ib{font-size:12.5px}#nagGo{display:none!important}.nag .btn{min-height:40px;padding:0 12px}}
+.ik td:first-child{font-weight:600}.ik td:nth-child(3){white-space:nowrap;color:var(--red);font-weight:700}
+.ik tbody tr{cursor:default}.ik.hid tbody tr{cursor:pointer}.ik.hid tbody tr:not(.rev) td:nth-child(2),.ik.hid tbody tr:not(.rev) td:nth-child(3){color:transparent;background:repeating-linear-gradient(90deg,var(--line) 0 10px,transparent 10px 14px);background-clip:content-box;border-radius:4px}
+.ik .w{display:inline-block;font-size:12px;color:var(--mut);font-weight:400;margin-left:6px}
+#ikf button{color:var(--ink);border-color:var(--line)}#ikf button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -181,39 +185,53 @@ footer{padding-bottom:110px}
 </header>
 
 <nav class="scroll" aria-label="Bölümler">
-  <a href="#harita">Kapsam haritası</a><a href="#h1">Hafta 1 · İcat</a><a href="#h2">Hafta 2 · İlk filmler</a><a href="#h3">Hafta 3 · Porter, Ince, Griffith</a><a href="#h4">Hafta 4 · Güldürü</a><a href="#h5">Hafta 5 · Alman sineması</a><a href="#zaman">Kronoloji</a><a href="#sinav">Sınav</a><a href="#destek">Teşekkür</a>
+  <a href="#ilkler">Kim neyin ilki?</a><a href="#h1">Hafta 1 · İcat</a><a href="#h2">Hafta 2 · Méliès</a><a href="#h3">Hafta 3 · Porter, Griffith</a><a href="#h4">Hafta 4 · Güldürü</a><a href="#h5">Hafta 5 · Almanya</a><a href="#zaman">Kronoloji</a><a href="#sinav">Sınav</a><a href="#destek">Teşekkür</a>
 </nav>
 
 <main>
 <!-- HARİTA -->
 <section class="band" id="harita"><div class="in">
-  <div class="inter"><div class="wk">Önce kapsam</div><h2>F5 haftaları kitapta nereye düşüyor?</h2><p>Vize 160. sayfaya kadar. Hocanın F5'teki haftalarını kitabın bölümleriyle eşledim, hangisinin tam, hangisinin kısmen kapsandığını işaretledim.</p></div>
+  <div class="inter"><div class="wk">Önce kapsam</div><h2>Vizede ne var?</h2><p>Kitabın ilk 160 sayfası, F5'teki ilk 5 hafta.</p></div>
   <table class="stack">
-    <thead><tr><th>F5 haftası</th><th>Kitapta karşılığı</th><th>Sayfa</th><th>Durum</th></tr></thead>
+    <thead><tr><th>Hafta</th><th>Konu</th><th>Sayfa</th></tr></thead>
     <tbody>
-      <tr><td>1 · Sinematografın icadı: teknik temeller</td><td>Giriş + Bölüm I (1.1–1.3): hareket yanılsaması, görüntünün yazımlanması, Cinematographe'a giden yol</td><td>7–28</td><td><span class="tag y">Tam</span></td></tr>
-      <tr><td>2 · İlk gösterimler, ilk filmler: Lumière, Méliès “Ay'a Seyahat”</td><td>1.4 İlk gösteriler + Bölüm II: filmcilik örgütleniyor, Méliès, Asya</td><td>29–89</td><td><span class="tag y">Tam</span></td></tr>
-      <tr><td>3 · Hollywood stüdyo sistemi, dramatik yapı: Porter, Griffith</td><td>2.2 Porter + Bölüm III: İtalyan epikleri, Thomas Ince, D. W. Griffith</td><td>64–122</td><td><span class="tag y">Tam</span></td></tr>
-      <tr><td>4 · Sessiz güldürü: Chaplin, Keaton, Lloyd</td><td>Bölüm IV: Mack Sennett, Chaplin (Keaton ve Lloyd yalnızca kısaca)</td><td>123–150</td><td><span class="tag y">Tam</span> <span class="tag p">Keaton/Lloyd az</span></td></tr>
-      <tr><td>5 · Alman dışavurumculuğu: Caligari, Metropolis, Wegener, Murnau, Pabst</td><td>Bölüm V girişi + 5.1 1920'lere dek Alman sineması (Prag'lı Öğrenci, Golem, UFA)</td><td>151–160</td><td><span class="tag p">Kısmen</span> Caligari s.161'de başlıyor</td></tr>
+      <tr><td>1</td><td>Sinematografın icadı, Edison ve Lumière'ler</td><td>7–40</td></tr>
+      <tr><td>2</td><td>İlk yıllar: Méliès, Pathé, Brighton Okulu, Asya</td><td>41–89</td></tr>
+      <tr><td>3</td><td>Porter, Ince, Griffith, stüdyo sistemi</td><td>64–122</td></tr>
+      <tr><td>4</td><td>Sessiz güldürü: Sennett, Chaplin (Lloyd ve Keaton kısaca)</td><td>123–150</td></tr>
+      <tr><td>5</td><td>Alman sinemasına giriş (Caligari 161. sayfada, kapsam dışı)</td><td>151–160</td></tr>
     </tbody>
   </table>
-  <div class="note"><b>Hocadan taktik:</b> F5'te adı geçen filmler (Lumière Fabrikasından Çıkan İşçiler, Ay'a Seyahat, Büyük Tren Soygunu, Bir Ulusun Doğuşu, Modern Zamanlar) sınavda “bu filmin sinema tarihine katkısı nedir?” diye açık uçlu soru olarak gelmeye çok müsait. Her biri için 3 katkıyı ezbere bil.</div>
+  <div class="note"><b>Taktik:</b> Hoca en çok iki şeyi sorar: <b>“kim neyin ilki?”</b> ve <b>“bu filmin sinema diline katkısı ne?”</b>. Aşağıdaki “İlkler” bölümünü ezberle, her haftanın “Mutlaka bil” kutusunu oku, sonra sınav modunda kendini dene.</div>
+</div></section>
+
+<!-- İLKLER -->
+<section class="band" id="ilkler"><div class="in">
+  <div class="inter"><div class="wk">En çok sorulan</div><h2>Kim Neyin İlki?</h2><p>Kitapta “ilk” diye geçen her şey burada. Ezber modunu açınca cevaplar gizlenir; satıra dokunup kontrol et.</p></div>
+  <div class="tabs" id="ikf" role="group" aria-label="İlkler filtresi" style="margin-top:0"></div>
+  <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:6px">
+    <button class="btn" type="button" id="ezber" aria-pressed="false">Ezber modu: kapalı</button>
+    <span style="color:var(--mut);font-size:14.5px" id="ikc"></span>
+  </div>
+  <table class="ik" id="iktab"><thead><tr><th>Neyin ilki?</th><th>Kim / hangi film</th><th>Yıl</th></tr></thead><tbody></tbody></table>
 </div></section>
 
 <!-- HAFTA 1 -->
 <section class="band" id="h1"><div class="in">
-  <div class="inter"><div class="wk">Hafta 1 · Kitap s. 7–40</div><h2>Sinematografın İcadı</h2><p>Sinemayı tek bir kişi icat etmedi. Fizyoloji, optik, kimya ve mekanikte yüzyıllar boyunca biriken buluşlar 19. yüzyılın sonunda bir araya geldi.</p></div>
-
+  <div class="inter"><div class="wk">Hafta 1 · s. 7–40</div><h2>Sinematografın İcadı</h2><p>Sinemayı tek kişi icat etmedi; optik, fotoğraf ve mekanik buluşları 1895'te birleşti.</p></div>
   <div class="galw"><div class="galh"><b>Görsel arşiv</b><div class="galnav"><button type="button" class="gp" aria-label="Önceki görsel">‹</button><button type="button" class="gn" aria-label="Sonraki görsel">›</button></div></div><div class="gal" tabindex="0" aria-label="Hafta 1 görselleri"><figure><img src="img/phena.jpg" alt="Plateau&#x27;nun phenakistoscope diski: dönerken yarıktan bakınca figür dans eder." loading="lazy" width="640" height="640"><figcaption>Plateau&#x27;nun phenakistoscope diski: dönerken yarıktan bakınca figür dans eder.<small>Joseph Plateau, University of Edinburgh Heritage Collection · CC BY 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Phenakistiscope_Pirouetting_Man_16_sections.gif" target="_blank" rel="noopener">Wikimedia</a></small></figcaption></figure><figure><img src="img/thau.jpg" alt="Müzede thaumatrope ve optik oyuncaklar (MUNCYT, İspanya)." loading="lazy" width="640" height="752"><figcaption>Müzede thaumatrope ve optik oyuncaklar (MUNCYT, İspanya).<small>Zarateman · CC0 · <a href="https://commons.wikimedia.org/wiki/File:Alcobendas_-_Museo_Nacional_de_Ciencia_y_Tecnolog%C3%ADa_(MUNCYT),_taumatropo.jpg" target="_blank" rel="noopener">Wikimedia</a></small></figcaption></figure><figure><img src="img/zoe.jpg" alt="Zoetrope: yarıklı silindirdeki resim şeridi dönünce canlanır." loading="lazy" width="640" height="427"><figcaption>Zoetrope: yarıklı silindirdeki resim şeridi dönünce canlanır.<small>Runner1616 · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Zoetrope_NN.jpg" target="_blank" rel="noopener">Wikimedia</a></small></figcaption></figure><figure><img src="img/lantern.jpg" alt="Kircher&#x27;in büyülü feneri (Ars Magna Lucis et Umbrae)." loading="lazy" width="560" height="448"><figcaption>Kircher&#x27;in büyülü feneri (Ars Magna Lucis et Umbrae).<small>Athanasius Kircher · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Illustration_of_a_magic_lantern_from_%E2%80%9CArs_Magna_Lucis_et_Umbrae%E2%80%9D.jpg" target="_blank" rel="noopener">Wikimedia</a></small></figcaption></figure><figure><img src="img/obscura.jpg" alt="Karanlık kutu (camera obscura) ilkesi, eski gravür." loading="lazy" width="560" height="360"><figcaption>Karanlık kutu (camera obscura) ilkesi, eski gravür.<small>Wellcome Collection · CC BY 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Optics;_the_principle_of_the_camera_obscura._Engraving._Wellcome_V0025358.jpg" target="_blank" rel="noopener">Wikimedia</a></small></figcaption></figure><figure><img src="img/dagu.jpg" alt="1839 tarihli Daguerreotype makinesi (Susse Frères)." loading="lazy" width="640" height="510"><figcaption>1839 tarihli Daguerreotype makinesi (Susse Frères).<small>Liudmila &amp; Nelson · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Susse_Fr%C3%A8res_Daguerreotype_camera_1839.jpg" target="_blank" rel="noopener">Wikimedia</a></small></figcaption></figure><figure><img src="img/muy.jpg" alt="Muybridge, The Horse in Motion (1878): dört ayağın birden yerden kesildiği an." loading="lazy" width="640" height="395"><figcaption>Muybridge, The Horse in Motion (1878): dört ayağın birden yerden kesildiği an.<small>Eadweard Muybridge · Public domain · <a href="https://commons.wikimedia.org/wiki/File:The_Horse_in_Motion_high_res.jpg" target="_blank" rel="noopener">Wikimedia</a></small></figcaption></figure><figure><img src="img/marey.jpg" alt="Marey&#x27;in fotoğrafik tüfeği ve içindeki döner disk." loading="lazy" width="560" height="426"><figcaption>Marey&#x27;in fotoğrafik tüfeği ve içindeki döner disk.<small>Louis Poyet · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Fusil_photographique_Marey2.png" target="_blank" rel="noopener">Wikimedia</a></small></figcaption></figure><figure><img src="img/kineto.jpg" alt="Edison&#x27;ın Kinetoscope&#x27;u: göz deliğinden tek kişilik izleme." loading="lazy" width="500" height="719"><figcaption>Edison&#x27;ın Kinetoscope&#x27;u: göz deliğinden tek kişilik izleme.<small>Albert Tissandier · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Kinetoscope.jpg" target="_blank" rel="noopener">Wikimedia</a></small></figcaption></figure><figure><img src="img/blackmaria.jpg" alt="Black Maria: Edison filmlerinin çekildiği kulübemsi stüdyo." loading="lazy" width="640" height="383"><figcaption>Black Maria: Edison filmlerinin çekildiği kulübemsi stüdyo.<small>William Kennedy Dickson · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Black_Maria.jpg" target="_blank" rel="noopener">Wikimedia</a></small></figcaption></figure><figure><img src="img/cine.jpg" alt="Lumière Cinématographe&#x27;ı (Institut Lumière, Lyon)." loading="lazy" width="640" height="988"><figcaption>Lumière Cinématographe&#x27;ı (Institut Lumière, Lyon).<small>Victorgrigas · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Institut_Lumi%C3%A8re_-_CINEMATOGRAPHE_Camera.jpg" target="_blank" rel="noopener">Wikimedia</a></small></figcaption></figure><figure><img src="img/lposter.jpg" alt="Cinématographe Lumière afişi (Henri Brispot, 1896)." loading="lazy" width="560" height="774"><figcaption>Cinématographe Lumière afişi (Henri Brispot, 1896).<small>Henri Brispot · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Cin%C3%A9matographe_Lumi%C3%A8re_(1896)_poster,_by_Henri_Brispot.jpg" target="_blank" rel="noopener">Wikimedia</a></small></figcaption></figure><figure><img src="img/plaque.jpg" alt="Grand Café&#x27;deki plaket: 28 Aralık 1895, ilk halka açık gösterim." loading="lazy" width="640" height="480"><figcaption>Grand Café&#x27;deki plaket: 28 Aralık 1895, ilk halka açık gösterim.<small>Tangopaso · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Plaque_Lumi%C3%A8re.jpg" target="_blank" rel="noopener">Wikimedia</a></small></figcaption></figure></div></div>
-  <h3>Önce büyük fikir: sinema bir yanılsamadır</h3>
-  <p>Kitap girişte sinemayı farklı ölçütlere göre tanımlar: aygıt olarak hareketli görüntüyü <b>kaydedip yeniden üreten araç</b>, işlev olarak eğlence, eğitim, propaganda ve kitle iletişim aracı, örgütlenme olarak <b>endüstri</b>, salonda izleme açısından bir <b>ritüel</b>, film metni olarak bir <b>anlatı</b>, estetik açıdan bir <b>sanat dalı</b>. Bunların hepsinin altında yatan ortak özellik ise <b>yanılsama yaratma niteliğidir</b>. İki yanılsama var:</p>
-  <div class="grid2">
-    <div class="card"><b>1) Hareket yanılsaması.</b> Durağan kareler belli bir hızla art arda perdeye düşer. Kareler arasındaki siyah boşlukları ve kaydedilmeyen anları göremeyiz; hareketi bütün olarak algılarız.</div>
-    <div class="card"><b>2) Derinlik yanılsaması.</b> İki boyutlu perdede üçüncü boyut izlenimi yaratılır. Kitaba göre sinemanın “büyüsü”, gerçekçiliğin yanılsamayla elde edilmesi çelişkisinden doğar.</div>
-  </div>
-
-  <h3>1.1 Hareket yanılsamasının esası</h3>
+  <div class="card"><b>Özet.</b> Sinema bir <b>yanılsamadır</b>: durağan kareler hızla art arda gösterilince hareket algılarız (hareket yanılsaması), düz perdede derinlik görürüz (derinlik yanılsaması). Bu yanılsamayı önce optik oyuncaklar, görüntüyü kaydetmeyi fotoğraf, hareketi “an”lara bölmeyi Muybridge ve Marey sağladı. Hepsini tek aygıtta toplayan Lumière'lerin <b>Cinématographe</b>'ı oldu.</div>
+  <h3>Mutlaka bil</h3>
+  <ul class="k">
+    <li><b>Thaumatrope</b> (Paris ve Herschel): kuş ve kafes döndürülünce birleşir.</li>
+    <li><b>Roget (1824)</b>: “görüntünün sürekliliği” kuramı.</li>
+    <li><b>Phenakistoscope (Plateau, 1830)</b>: yarıklı ve resimli iki dönen disk.</li>
+    <li><b>Büyülü fener (Kircher, 1684)</b>: görüntüyü perdeye yansıtır, yani toplu izleme.</li>
+    <li><b>Praxinoscope (Reynaud, 1877)</b>: aynalı silindir; 1892'de <b>Optik Tiyatro</b>.</li>
+    <li><b>Fotoğrafın yolu:</b> camera obscura (karanlık kutu), Niépce 1822, Daguerre 1837, Talbot negatif-pozitif, Goodwin selüloit, Eastman film makarası.</li>
+    <li><b>Muybridge</b>: 24 kamerayla koşan at (Stanford'ın iddiası). <b>Marey</b>: hareketi tek kamerayla böldü (fotoğrafik tüfek, chronophotographie).</li>
+    <li><b>Kare hızı:</b> sessiz dönemde saniyede 16, sesle birlikte 24.</li>
+  </ul>
   <div class="fig thau">
     <button class="th" id="thau" type="button" aria-label="Thaumatrope'u çevir" style="border:0;background:none;padding:0;cursor:pointer">
       <svg viewBox="0 0 160 160"><circle cx="80" cy="80" r="74" fill="var(--paper)" stroke="var(--film)" stroke-width="4"/>
@@ -222,134 +240,42 @@ footer{padding-bottom:110px}
         <g class="cage" fill="none" stroke="var(--film)" stroke-width="3"><path d="M44 125V70q36-40 72 0v55z"/><path d="M56 125V62M68 125V54M80 125V50M92 125V54M104 125V62"/><path d="M40 125h80"/></g>
       </svg>
     </button>
-    <figcaption style="margin:0"><b style="color:var(--ink)">Thaumatrope'a dokun.</b> Bir yüzünde kuş, öbür yüzünde kafes. Hızla çevrilince kuş kafesin içindeymiş gibi görünür. Paris ve Herschel'in bu oyuncağı, uyarıcı ortadan kalksa bile imgenin bir süre zihinde kaldığını kanıtlar. Kitaba göre imgelerin birbirine “sarkması” gözde değil, beynin görme merkezinde gerçekleşir.</figcaption>
+    <figcaption style="margin:0"><b style="color:var(--ink)">Thaumatrope'a dokun:</b> kuş ve kafes hızla dönünce kuş kafese girer. Uyarıcı gitse de imge bir süre zihinde kalır; sinema bu yanılsamaya dayanır.</figcaption>
   </div>
-  <ul class="tl">
-    <li><b class="y">1684</b><span>Kircher'in “büyülü fener”i (magia cystera): mum ışığı ve aynalı merceklerle görüntüyü perdeye yansıttı, İsa'nın hayatını gösterdi. Fikir eski Mısır'dan ve Platon'un mağarasından beri biliniyordu. Önemi: <b>tek kişilik bakmak yerine toplu izleme</b>.</span></li>
-    <li><b class="y">Newton</b><span>Güneşi aynada izledikten sonra karanlık odada gözünün önünde kalan ve zamanla sönen ışıklı imgeyi gözlemledi. Renk çarkıyla, hızla dönen renklerin beyaza dönüştüğünü kanıtladı. Bu olguya dayanan ilk oyuncak: “göz kamaştırıcı topaç” (1771).</span></li>
-    <li><b class="y">1811</b><span>Charles Bell iki tür sinir sistemi olduğunu (duyusal ve motor) öne sürdü, Magendie 1822'de kanıtladı. Helmholtz gibi bilim insanlarının çalışmaları 1870'lerde <b>deneysel psikolojinin</b> zeminini hazırladı.</span></li>
-    <li><b class="y">1824</b><span>Peter Mark Roget, “hareketli nesneler açısından görüntünün sürekliliği” kuramını ortaya attı: zihin hareket olmayan yerde hareket algılar.</span></li>
-    <li><b class="y">1830</b><span>Joseph Plateau <b>Phenakistoscope</b>'u yaptı: aynı merkez etrafında dönen iki disk vardır, alttakinde hareketin aşamaları çizili, üsttekinde yarıklar açılmıştır. Plateau da Newton gibi güneşe bakarak kör olmuştu.</span></li>
-    <li><b class="y">1833</b><span>Stampfer'in Stroboscope'u, ardından Faraday çarkı. Horner'ın Daedalum'u (1834) sonradan <b>Zoetrope</b> adını aldı. Oyuncakçılar bunları hızla seri üretime soktu.</span></li>
-    <li><b class="y">1853</b><span>Uchatius, Phenakistoscope'u büyülü fenerle birleştirip elle yapılmış resimleri perdeye yansıttı.</span></li>
-    <li><b class="y">1877</b><span>Émile Reynaud'nun <b>Praxinoscope</b>'u: yarıklı silindirin içinde resimler, ortada ayna düzeneği. 1892'de <b>Optik Tiyatro</b>'yu (Théâtre Optique) kurdu, yüzlerce metrelik resimli kuşaklar gösterdi. Bu yolla <b>para kazanan ilk kişi</b> odur.</span></li>
-  </ul>
-  <div class="note"><b>Kitap dışı ama faydalı:</b> 1912'de Max Wertheimer hareket yanılsamasını <b>“phi olgusu”</b> diye inceledi. Gestaltçılar gözün dış dünyayı bir kamera gibi aynen yansıttığı fikrine karşı çıktı (bu bilgi kitabın 17 numaralı dipnotunda geçiyor).</div>
-
-  <h3>1.2 Görüntünün yazımlanması (fotoğrafın yolu)</h3>
-  <div class="grid2">
-    <div class="card"><b>Saydam kutu (camera lucida)</b><br>18. yüzyılda zenginleşen orta sınıf portre istedi, ressamlar yetişemedi. Bu işi saydam kutuyu kullanan amatörler üstlendi: bir prizma nesnenin görüntüsünü kâğıda düşürür, hatları çizilir. Arkasında <b>doğalcılık (natüralizm)</b> doktrini vardır: doğa bilimlerinin yöntemlerini sanata uygulama çabası.</div>
-    <div class="card"><b>Karanlık kutu (camera obscura)</b><br>İlkesini Leonardo da Vinci tanımladı, della Porta 1569'da <i>Doğa Büyüsü</i> kitabında ayrıntılı anlattı. Küçük bir delikten giren ışık ters bir görüntü oluşturur. Mercekler gelişince görüntü düzgün elde edildi. Fotoğraf makinesi, karanlık kutunun matematikle geliştirilmiş biçimidir.</div>
-  </div>
-  <ul class="tl">
-    <li><b class="y">1819</b><span>Herschel, gümüş tuzlarının hiposülfitte eridiğini buldu (görüntüyü sabitlemenin yolu).</span></li>
-    <li><b class="y">1822</b><span>Niépce ilk fotoğrafı üretti; 1841'de poz süresi 3 dakikaya indi.</span></li>
-    <li><b class="y">1837</b><span>Daguerre'in <b>Daguerreotype</b>'i: 15 dakika poz, tek ve büyük tabakalar (bugünkü Polaroid'e en yakın sistem).</span></li>
-    <li><b class="y">1839</b><span>Talbot <b>negatif-pozitif</b> yöntemini geliştirdi: aynı görüntü istenildiği kadar çoğaltılabilir. Kâğıt negatiflerin yerini sonra Goodwin'in selüloit filmi aldı.</span></li>
-    <li><b class="y">1887</b><span>Hannibal Goodwin selüloit tabanlı fotoğrafik pelikülün patentini aldı. George Eastman (Kodak) <b>film makarasının</b> mucididir. 1900 Paris Fuarı'nı gezen her 100 kişiden 17'sinin elinde fotoğraf makinesi vardı.</span></li>
-  </ul>
-
-  <h3>1.3 Cinematographe'a giden yol: hareketi “an”lara bölmek</h3>
-  <div class="fig">
-    <svg viewBox="0 0 720 150" aria-label="Muybridge düzeneği şeması: pist boyunca 24 kamera ve gerili teller">
-      <rect x="0" y="0" width="720" height="150" fill="none"/>
-      <g id="cams"></g>
-      <line x1="20" y1="118" x2="700" y2="118" stroke="var(--mut)" stroke-width="2"/>
-      <g id="wires"></g>
-      <text x="22" y="142" font-size="13" fill="var(--mut)" font-family="Inter, sans-serif">Pist · koşan at teli koparınca o kameranın örtücüsü açılır</text>
-    </svg>
-    <figcaption><b>Muybridge'in düzeneği (şema).</b> Vali Leland Stanford, dörtnala koşan atın dört ayağının bir an yerden kesildiğine dair 25.000 dolarlık iddiaya girmişti (1872). Muybridge pist boyunca 24 kamera dizdi, örtücüleri pistte gerili tellere bağladı. At tellere değdikçe fotoğraflar çekildi ve iddia 1877'de kanıtlandı. Sonuç: <b>insan gözünün göremediğini fotoğraf görünür kıldı</b>. 1887'de 20.000 fotoğraflık, 11 ciltlik <i>Animal Locomotion</i> yayımlandı.</figcaption>
-  </div>
-  <div class="grid2">
-    <div class="card"><b>Muybridge</b>: hareketi <u>çok sayıda kamerayla</u> (12–40 kamera) böldü.</div>
-    <div class="card"><b>Marey (1882)</b>: hareketi <u>tek kamerayla</u> art arda kaydetti. Arkadaşı Janssen'in Venüs'ü çekmek için yaptığı “fotoğrafik tabanca”yı (1874) geliştirip <b>fotoğrafik tüfek</b> yaptı. 1887'de kâğıt şerit rulolarla dakikada 100 kare çekti. Yöntemin adı: <b>chronophotographie</b>.</div>
-  </div>
-  <p><b>Mühendislik sorunu: kesintili hareket.</b> Film objektifin arkasında bir an durur, görüntü kaydedilir, sonra ilerler. Örtücü film dururken açılır, ilerlerken kapanır; yoksa görüntü bulanıklaşır. Gösterimde de aynı eşzamanlılık gerekir. Önceleri göstericide örtücü olmadığından görüntü dikey olarak titriyordu. Çözüm, filmin kenarına açılan <b>delikler</b> ve onları çeken <b>tırnaklar</b> oldu. En doğal hareket izlenimi önce saniyede <b>16 kare</b> (sessiz dönem boyunca), sesle birlikte <b>24 kare</b> hızla elde edildi.</p>
-
-  <h3>“Sinemayı kim icat etti?” Tek yanıt yok</h3>
-  <table class="stack">
-    <thead><tr><th>Ülke</th><th>Kim / aygıt</th><th>Neden önemli</th></tr></thead>
+  <h3>Edison mu, Lumière mi?</h3>
+  <table>
+    <thead><tr><th></th><th>Edison & Dickson</th><th>Lumière Kardeşler</th></tr></thead>
     <tbody>
-      <tr><td>ABD</td><td>Edison & Dickson: <b>Kinetograph</b> (kamera, elektrikli) + <b>Kinetoscope</b> (göz deliğinden bakılan aygıt, 1888)</td><td>Tek kişilik izleme. İlk deneme sesliydi (Phonograph eşliğinde). Film döngü halindeydi, saniyede 48 kare. Çekimler “Black Maria” adlı stüdyoda yapıldı.</td></tr>
-      <tr><td>İngiltere</td><td>William Friese-Greene</td><td>Erken projeksiyon patentleri</td></tr>
-      <tr><td>Fransa</td><td>Louis Le Prince</td><td>Erken projeksiyon patentleri</td></tr>
-      <tr><td>Almanya</td><td>Max & Emil Skladanowsky: <b>Bioskop</b></td><td>1 Kasım 1895'te Berlin'de ücretli gösterim yaptılar, Lumière'den birkaç hafta önce.</td></tr>
-      <tr><td>Fransa</td><td>Louis & Auguste Lumière: <b>Cinématographe</b></td><td>“Sinema” sözcüğünün kaynağı, isim babası. Kullanışlı ve sağlam aygıt.</td></tr>
+      <tr><td><b>Aygıt</b></td><td>Kinetograph (kamera) + Kinetoscope (gösterici)</td><td>Cinématographe: kamera, gösterici ve baskı makinesi tek aygıtta</td></tr>
+      <tr><td><b>İzleme</b></td><td>Göz deliğinden, tek kişi</td><td>Perdede, toplu</td></tr>
+      <tr><td><b>Çalışma</b></td><td>Elektrikli, ağır</td><td>Elle çevrilir, hafif, taşınabilir</td></tr>
+      <tr><td><b>Sonuç</b></td><td>Sonra Vitascope'la (1896) perdeye geçti</td><td>28 Aralık 1895, Grand Café: “ilk” gösterim kabul edilir</td></tr>
     </tbody>
   </table>
-
-  <h3>1.4 İlk gösteriler, ilk filmler: Edison ve Lumière'ler</h3>
-  <div class="grid2">
-    <div class="card"><b>Edison cephesi</b>
-      <ul class="k">
-        <li><i>Fred Ott'un Aksırığı</i> (1889): ABD'de selüloite kaydedilen ilk film. Bir işçi kameraya doğru aksırır, <b>yakın çekim</b> ölçeğinde.</li>
-        <li>Kitaba göre ilk Kinetoscope gösterimi 1893'te yapıldı ama halka tanıtımı 1896'da Broadway'deydi. Bu yüzden <b>“ilk” sinema gösterisi Lumière'lerinki kabul edilir</b>.</li>
-        <li><i>May Irwin ile John Rice'ın Öpücüğü</i> (1895): yakın çekimli ilk kucaklaşma, ilk ahlaki tepkiler.</li>
-        <li>Edison projeksiyona direnmekten vazgeçti ve 1896'da <b>Vitascope</b> ile perdeye geçti. Aygıtın asıl mucidi Thomas Armat'tı.</li>
-      </ul></div>
-    <div class="card"><b>Lumière cephesi</b>
-      <ul class="k">
-        <li>Baba Antoine'ın Lyon'daki fabrikası, Kodak'tan sonra dünyanın en büyük ikinci fotoğraf malzemesi fabrikasıydı.</li>
-        <li>Edison patentini Avrupa'ya genişletmeyince Louis ve Auguste 1895'te <b>Cinématographe</b>'ın patentini aldı. Aygıt kamera, gösterici ve baskı makinesi işlevini birlikte görüyordu. Saniyede 16 kare çekiyordu, elle çevriliyordu ve hafifti.</li>
-        <li><b>28 Aralık 1895</b>: Paris'te, Capucines Bulvarı'ndaki Grand Café'nin Hint Salonu'nda, 1 frank karşılığında ilk genel gösteri yapıldı.</li>
-        <li>Lumière'ler dünyaya kameraman ekipleri gönderdi, 1000'den fazla tek çekimlik film biriktirdi ve Edison'a karşı pazarı kazandı. 1900'de haklarını Charles Pathé'ye devrettiler.</li>
-      </ul></div>
-  </div>
-  <div class="note"><b>Neden Lumière kazandı?</b> Edison aygıtının elektrikle çalışmasında ısrar etti, bu da onu ağır ve hareketsiz bıraktı. Cinématographe ise elle kurulabildiği ve hafif olduğu için her yere taşınabildi. Saniyede 16 kare hem filmden tasarruf sağladı hem gösterimde daha az gürültü çıkardı.</div>
-
-  <p><b>Lumière filmlerinin özellikleri:</b> gerçek mekânda, sabit çerçeveli, tek çekimlik filmler. Kitap dört filmi ayırır:</p>
-  <ul class="k">
-    <li><i>Lumière Fabrikasından Çıkan İşçiler</i> (ilk gösterimde vardı): çerçeveyi dolduran hareketli kalabalık, bir bisikletli ve bir köpek dikkat çeker.</li>
-    <li><i>Bahçıvanın Sulanışı</i> (L'Arroseur arrosé): önceden planlanmış küçük bir öykü anlatır. <b>Sinemadaki ilk komedi</b> kabul edilir.</li>
-    <li><i>Kağıt Oyunu</i> (1895): Cézanne'ın tablosundaki gibi kâğıt oynayan iki kişi. Eylem çokluğu seyirciye kamerayı unutturur.</li>
-    <li><i>Trenin Gara Girişi</i> (kitapta 1897): trenin <b>diyagonal kompozisyonu</b>, seyircide yarattığı etkiyle en ünlüsü.</li>
-  </ul>
-  <div class="note"><b>Sınavda çıkar:</b> Lumière'lerin gerçekçi yaklaşımı <b>belgeselci geleneği</b> başlattı. Bu çizgi Jiga Vertov, Jean Renoir ve İtalyan yeni gerçekçilerine uzanır. Méliès ile doğan çizgi ise <b>filmsel kurmaca geleneğidir</b>. Sinemayı kuşatan iki zıt eğilim bunlardır.</div>
-
-  <details class="ask"><summary>Edison'ın Kinetoscope'u ile Lumière'lerin Cinématographe'ı arasındaki 3 temel fark ne?</summary>
-  <p>(1) Kinetoscope'ta göz deliğinden <b>tek kişi</b> izler, Cinématographe ise perdeye yansıtıp <b>toplu izleme</b> sağlar. (2) Edison'ın aygıtı <b>elektrikli ve ağırdır</b>, Cinématographe <b>elle çevrilir, hafiftir, taşınabilir</b>. (3) Cinématographe <b>kamera, gösterici ve baskı makinesi</b> işlevlerini tek aygıtta toplar ve saniyede 16 kareyle çalışır (Kinetoscope 48 kare).</p></details>
-
+  <p><b>Lumière filmleri:</b> gerçek mekânda, sabit kamerayla çekilmiş tek çekimlik filmler. <i>Fabrikadan Çıkan İşçiler</i>, <i>Bahçıvanın Sulanışı</i> (ilk komedi), <i>Trenin Gara Girişi</i> (diyagonal kompozisyon). Bu çizgi <b>belgeselci geleneği</b> başlatır.</p>
+  <details class="ask"><summary>“Sinemayı kim icat etti?” sorusunun cevabı neden tek değil?</summary>
+  <p>Aygıtlar yüzyıllık bilgi birikiminden doğdu ve birçok ülkede aynı dönemde ortaya çıktı: Edison (ABD), Friese-Greene (İngiltere), Le Prince (Fransa), Skladanowsky (Almanya). Lumière'ler kullanışlı aygıtları ve “sinema” sözcüğüyle <b>isim babası</b> oldu, ama tek mucit değil.</p></details>
   <div class="flip" data-cards="1"></div>
-  <p class="pics" aria-label="Gerçek görseller">
-    <a href="https://commons.wikimedia.org/w/index.php?search=Phenakistiscope+disc" target="_blank" rel="noopener">Phenakistoscope diskleri</a>
-    <a href="https://commons.wikimedia.org/w/index.php?search=Muybridge+horse+in+motion" target="_blank" rel="noopener">Muybridge at serisi</a>
-    <a href="https://commons.wikimedia.org/w/index.php?search=Praxinoscope" target="_blank" rel="noopener">Praxinoscope</a>
-    <a href="https://commons.wikimedia.org/w/index.php?search=Kinetoscope" target="_blank" rel="noopener">Kinetoscope</a>
-    <a href="https://commons.wikimedia.org/w/index.php?search=Cinematographe+Lumiere" target="_blank" rel="noopener">Cinématographe</a>
-    <a href="https://commons.wikimedia.org/w/index.php?search=Black+Maria+Edison+studio" target="_blank" rel="noopener">Black Maria stüdyosu</a>
-  </p>
   <div class="films" data-w="1"></div>
 </div></section>
 
 <!-- HAFTA 2 -->
 <section class="band" id="h2"><div class="in">
-  <div class="inter"><div class="wk">Hafta 2 · Kitap s. 41–89</div><h2>Sinemanın İlk Yılları</h2><p>Hareketin perdede yinelenmesi sıradanlaşınca sinemayı kurtaran şey öykü anlatmak, yani kurmaca oldu. Bu sırada filmcilik bir ticaret olarak örgütleniyordu.</p></div>
-
+  <div class="inter"><div class="wk">Hafta 2 · s. 41–89</div><h2>İlk Yıllar ve Méliès</h2><p>Hareketli resim sıradanlaşınca sinemayı kurtaran şey öykü anlatmak oldu.</p></div>
   <div class="galw"><div class="galh"><b>Görsel arşiv</b><div class="galnav"><button type="button" class="gp" aria-label="Önceki görsel">‹</button><button type="button" class="gn" aria-label="Sonraki görsel">›</button></div></div><div class="gal" tabindex="0" aria-label="Hafta 2 görselleri"><figure><img src="img/moon.jpg" alt="Ay&#x27;a Seyahat (1902): kapsül Ay&#x27;ın gözüne saplanır." loading="lazy" width="640" height="495"><figcaption>Ay&#x27;a Seyahat (1902): kapsül Ay&#x27;ın gözüne saplanır.<small>Breve Storia del Cinema · Public domain · <a href="https://commons.wikimedia.org/wiki/File:A_Trip_to_the_Moon_(Le_Voyage_dans_la_Lune).jpg" target="_blank" rel="noopener">Wikimedia</a></small></figcaption></figure><figure><img src="img/mstudio.jpg" alt="Méliès&#x27;in Montreuil&#x27;deki camlı stüdyosu: Fransa&#x27;nın ilk film stüdyosu." loading="lazy" width="640" height="510"><figcaption>Méliès&#x27;in Montreuil&#x27;deki camlı stüdyosu: Fransa&#x27;nın ilk film stüdyosu.<small>Bilinmiyor · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Melies%27s_Montreuil_studio.jpg" target="_blank" rel="noopener">Wikimedia</a></small></figcaption></figure><figure><img src="img/strand.jpg" alt="Strand Tiyatrosu&#x27;nun içi (1914, Broadway): ilk büyük lüks salon." loading="lazy" width="560" height="388"><figcaption>Strand Tiyatrosu&#x27;nun içi (1914, Broadway): ilk büyük lüks salon.<small>Bilinmiyor. Architect: Thomas W. Lamb. · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Interior_of_Strand_Theatre_in_Manhattan.jpeg" target="_blank" rel="noopener">Wikimedia</a></small></figcaption></figure></div></div>
-  <h3>Panayırdan endüstriye</h3>
-  <p><b>1897 yangını:</b> Fransa'da bir pazardaki film gösterisinde göstericinin eter lambası patladı, çadır tavanlı baraka alev aldı ve 100'den fazla kişi öldü. Bu olay sinemanın uzun süre alt kesimlerin eğlencesi sayılmasına yol açtı. 1920'lere dek film salonları işsizlerin, denizcilerin, askerlerin ve çocukların toplandığı yerler olarak görüldü.</p>
-  <table class="stack">
-    <thead><tr><th>Ülke</th><th>Sinema nasıl gelişti?</th><th>Anahtar isimler ve olgular</th></tr></thead>
-    <tbody>
-      <tr><td><b>ABD</b>: atraksiyon</td><td>Önce gösteri olarak, sonra ticari örgütlenme ve tekelleşme yoluyla</td><td>İlk yapım şirketi Dickson'ın American Mutoscope'u, ardından Biograph ve Vitagraph. İlk salon Electric (Los Angeles, 1902). <b>Nickelodeon</b>'lar Pittsburgh'da açıldı: yaklaşık 200 kişilik, piyano eşlikli salonlar, 1908'de 5000, 1909'da 8000 tane. Strand (1914, Broadway): 30 kişilik orkestralı lüks salon.</td></tr>
-      <tr><td><b>Fransa</b>: endüstri</td><td>ABD'den önce endüstrileşti</td><td><b>Pathé</b> (horoz amblemli): Vincennes stüdyosu, Zecca ile günde 1–2 film, fabrikasyon üretim. 1903–1909'da dünyaya egemen oldu. İlk 20 kopya maliyeti karşılıyordu. 1907'de satış yerine kiralamaya geçti. Dünyanın ilk haftalık haber filmi <i>Pathé Journal</i>. Rakibi <b>Gaumont</b>. Birinci Dünya Savaşı'yla gerilediler.</td></tr>
-      <tr><td><b>İngiltere</b>: zanaat</td><td>Dış çekim, gerçekçilik, toplumsal konular</td><td><b>Brighton Okulu</b>. G. A. Smith: bindirme patenti (1897), ilk kurgu denemesi (1900). Williamson: <i>Çin Misyonerliğine Saldırı</i> (1900) ile paralel kesme. Collins: “komik takip”. Hepworth: <i>Rover'ın Kurtarışı</i> (1905). 1909 Sinema Filmleri Yasası: sinemaya <b>yasal düzenleme getiren ilk ülke</b>.</td></tr>
-      <tr><td><b>Danimarka</b></td><td>1909–1914'te Avrupa'yı etkiledi</td><td><b>Nordisk</b> (1906): kaliteli melodramlar. Asta Nielsen <b>“vamp” geleneğini</b> başlattı. Alman sinemasını derinden etkiledi.</td></tr>
-      <tr><td><b>İsveç</b></td><td>Sanatsal değer ve saygınlık</td><td><b>Svenska Bio</b> (1907): Ibsen uyarlamaları, psikolojik derinlik. Sinema baştan bir sanat dalı olarak kabul gördü.</td></tr>
-    </tbody>
-  </table>
-
-  <h3>Patent savaşları ve ilk tekel</h3>
-  <ul class="tl">
-    <li><b class="y">1897</b><span>Edison patent davaları açmaya başladı. On yılda sinemayla ilgili 500 dava gündeme geldi.</span></li>
-    <li><b class="y">1907</b><span>Üretim fazlası krizi çıktı.</span></li>
-    <li><b class="y">1908</b><span><b>Motion Picture Patents Company</b> kuruldu: <b>ilk sinema tekeli</b>. Edison'ın önderliğindeki 10 kuruluşun ikisi Fransızdı: <b>Méliès ve Pathé</b>. Tekel filmleri 1–2 makarayla (8–12 dakika) sınırladı.</span></li>
-    <li><b class="y">1910</b><span><b>General Film Company</b> lisanslı dağıtımcıları tek gövdede topladı. Haftalık seyirci 26 milyona ulaştı.</span></li>
-    <li><b class="y">1912+</b><span>Bağımsızlar İtalyan ve Fransız örneklerine güvenip <b>uzun film</b> çekti, tekelden kaçıp batıya gitti ve <b>Hollywood</b>'u kurdu. Yüksek Mahkeme Patent Şirketi'ni yasa dışı tekel ilan edip dağıttı.</span></li>
+  <div class="card"><b>Özet.</b> 1900'lerde sinema her ülkede farklı gelişti: <b>ABD'de atraksiyon</b> (nickelodeon'lar, patent savaşları, ilk tekel), <b>Fransa'da endüstri</b> (Pathé), <b>İngiltere'de zanaat</b> (Brighton Okulu). Bu dönemin yıldızı <b>Méliès</b>: kamerayı bir sihirbazlık aracına çevirip <b>kurmaca geleneğini</b> başlattı.</div>
+  <h3>Mutlaka bil</h3>
+  <ul class="k">
+    <li><b>1897 Paris yangını:</b> bir pazardaki gösteride 100'den fazla kişi öldü; orta sınıf sinemadan uzaklaştı.</li>
+    <li><b>Nickelodeon:</b> beş sentlik, piyano eşlikli küçük salon. Göçmenlerin Amerikan yaşamına uyumuna yardım etti.</li>
+    <li><b>Motion Picture Patents Company (1908):</b> Edison önderliğinde ilk tekel. Filmleri 1–2 makarayla (8–12 dk) sınırladı. Bağımsızlar kaçıp <b>Hollywood</b>'u kurdu.</li>
+    <li><b>Pathé:</b> fabrikasyon üretim (Zecca), 1903–1909 dünya egemenliği, ilk haftalık haber filmi.</li>
+    <li><b>Brighton Okulu:</b> Smith (bindirme, ilk kurgu denemesi), Williamson (paralel kesme), Hepworth (<i>Rover'ın Kurtarışı</i>).</li>
+    <li><b>Danimarka</b> (Nordisk, Asta Nielsen) ve <b>İsveç</b> (Svenska Bio, Ibsen uyarlamaları): sinemaya ciddiyet ve saygınlık.</li>
+    <li><b>Film d'Art (1908):</b> tiyatro oyuncularıyla saygın uyarlamalar; “sanat filmi” terimi buradan.</li>
+    <li><b>Japonya:</b> sinema tiyatronun uzantısı; filmi canlı anlatan <b>benşi</b>, kadın rollerinde erkek oyuncular (<b>oyama</b>).</li>
   </ul>
-  <div class="note"><b>Toplumsal boyut (ÖÇ4):</b> Nickelodeon'lar, İngilizce bilmeyen Avrupalı göçmen işçilerin sessiz filmler sayesinde yeni ülkelerine uyum sağlamasına yardım etti. ABD sinemayı bilinçli olarak Amerikan yaşam biçimini benimsetmek için kullandı. Birinci Dünya Savaşı'ndan sonra aynı hedef dünya seyircisine yöneldi.</div>
-
-  <h3>2.2 Georges Méliès: sinemanın ilk yaratıcı sanatçısı</h3>
+  <h3>Méliès: katkıları ve sınırları</h3>
   <div class="fig">
     <svg viewBox="0 0 720 220" aria-label="Durdur-çek hilesi: aynı kadraj, kamera durur, sahne değişir">
       <g font-family="Inter, sans-serif" font-size="14" fill="var(--ink)">
@@ -370,189 +296,105 @@ footer{padding-bottom:110px}
     <figcaption><b>1898, Paris Opera Meydanı.</b> Méliès'in kamerası çekim sırasında takıldı. Yeniden çalıştırılana kadar sokak akmaya devam etti. Filmi izlediğinde bir otobüsün cenaze arabasına, bir kadının erkeğe dönüştüğünü gördü. Hareketli resmin “sihirli” kapasitesini böyle keşfetti.</figcaption>
   </div>
   <div class="grid2">
-    <div class="card"><b>Kimdir?</b> 1861 doğumlu, varlıklı ailenin çocuğu. Gözbağcı (illüzyonist), karikatürist ve sahne ressamıydı. 1888'de Robert-Houdin'in tiyatrosunu satın aldı (binanın üst katı baba Lumière'e kiralıydı). Cinématographe'ı satın alamayınca 1896'da bir Bioscope edindi ve <b>Fransa'nın ilk stüdyosunu</b> (cam duvarlı) kurdu.</div>
-    <div class="card"><b>Geliştirdiği hileler:</b> bindirme, erime, hareketsiz görüntü, hızlandırılmış ve yavaşlatılmış hareket, kararma-açılma, maskeleme, tersine hareket. Kadın işçilere filmleri kare kare elle boyatarak <b>ilk “renkli” filmleri</b> yaptı. 1910'a gelindiğinde bütün hileleri herkes çözmüştü.</div>
+    <div class="card"><b>Katkıları</b><ul class="k" style="margin:6px 0 0;padding-left:18px">
+      <li>Durdur-çek hilesini keşfetti; bindirme, erime, ters hareket.</li>
+      <li>Sahneleri önceden düzenledi: “sinemanın ilk yaratıcı sanatçısı”.</li>
+      <li>İlk masal ve edebiyat uyarlamaları; kurmaca geleneği.</li>
+      <li><b><i>Ay'a Seyahat</i> (1902):</b> 30 tablo, Jules Verne parodisi.</li></ul></div>
+    <div class="card"><b>Sınırları</b><ul class="k" style="margin:6px 0 0;padding-left:18px">
+      <li>Kamera sabit, hep toplu çekim; yakın çekim yok.</li>
+      <li>Kamera = koltuktaki tiyatro seyircisi.</li>
+      <li>Karakterler derinliksiz, duygu yok.</li>
+      <li>Korsan kopyalar ve Pathé borcuyla iflas etti; filmleri eritildi.</li></ul></div>
   </div>
-  <ul class="tl">
-    <li><b class="y">1899</b><span><i>Dreyfus Davası</i>: tarihî ve güncel olaya dayalı kurmaca.</span></li>
-    <li><b class="y">1900</b><span><i>Kül Kedisi</i>: 20 ayrı sahne (Méliès'in deyişiyle “yapay olarak düzenlenmiş sahneler”). Tablolar birleştirilerek <b>anlatı bütünlüğü</b> sağlandı. Bir tür kurguydu, ABD'de büyük hayranlık uyandırdı.</span></li>
-    <li><b class="y">1902</b><span><b><i>Ay'a Seyahat</i></b>: 30 tablo, dönemin filmlerinin 3 katı uzunluk. Jules Verne'den yola çıkan bir <b>parodi</b>: bilime ve teknolojiye duyulan ilgiyle, profesörlerle ve politikacılarla alay eder. Uzay kapsülü Ay'ın gözüne saplanır.</span></li>
-    <li><b class="y">1903</b><span>New York'ta <b>Star Film</b> şubesi açıldı. Korsan kopyalar Méliès'i Amerikan gelirinden mahrum bıraktı.</span></li>
-    <li><b class="y">1904</b><span><i>Olanaksız Bir Yolculuk</i>: 7.500 dolara mal oldu, Porter'ın <i>Büyük Tren Soygunu</i>'nun gölgesinde kaldı. Liderlik Amerikalılara geçti.</span></li>
-    <li><b class="y">1911–38</b><span>Pathé'ye borçlandı, 1923'te iflas etti. 1200 filmi ayakkabı hammaddesi yapılmak üzere eritildi. Montparnasse Garı'nda büfe işletti. 1938'de öldü; cenaze masraflarını Fransız ve İngiliz film çalışanları karşıladı. Bugün yaklaşık 100 filmi kalmıştır.</span></li>
-  </ul>
-  <div class="note"><b>Méliès'in sınırı (eleştiri sorusu gelir!):</b> Kamerayı koltuğundaki <b>tiyatro seyircisinin yerine</b> koydu. Kamera sabittir, hep toplu çekim ölçeği kullanılır, <b>yakın ve ayrıntı çekim yoktur</b>, açı değişmez. Kişiler derinliksiz tiplerdir, filmler duygusal düzeyden yoksundur. Yine de iki büyük katkısı var: <b>(1)</b> sahneleri önceden seçip düzenleyerek yaratıcılığı işe kattı (“sinemanın ilk yaratıcı sanatçısı”); <b>(2)</b> imgelemi öykü örgüsüne bağladı, ilk edebiyat, masal ve destan uyarlamalarını yaptı. Popüler filmlerden çok <b>avangard</b> sinemacıları etkiledi.</div>
-  <p><b>Film d'Art (1908):</b> Calmettes'in <i>Dük Dö Giz'e Yapılan Suikast</i>'i ünlü tiyatro oyuncularıyla çekildi ve zengin, eğitimli kitleleri sinemaya çekti. Sinematografik anlatıma katkısı olmasa da sinemanın saygınlığını artırdı ve <b>“sanat filmi”</b> terimi buradan geldi. Méliès'in fantezilerinin yadırganmasında da payı oldu.</p>
-
-  <h3>2.3 Sinema Asya'da</h3>
-  <div class="grid2">
-    <div class="card"><b>Genel tablo</b><br>Sinema Asya'ya yabancı şirketlerin kameramanlarıyla geldi. Sessiz dönemde çoğu ülkede yabancı film egemendi, yerli yapım için sesli dönemi beklemek gerekti (ses anadili getirdi). Üç istisna vardı: <b>Hindistan</b> (Ramayana ve Mahabharata uyarlamaları), <b>Filipinler</b> (zarzuela geleneği, perde arkasından canlı şarkı) ve <b>Japonya</b>. Sömürgelerde erken bir <b>sansür</b> kuruldu. Çin'de sinema edebiyatın bir biçimi sayıldı ve senaryo öne çıktı.</div>
-    <div class="card"><b>Japonya</b><br>Sinema fotoğrafın değil <b>tiyatronun uzantısı</b> olarak algılandı. Film bir “temsil” değil, bir <b>“sunuş”</b>tur. Perdedeki görüntüyü anlatıp yorumlayan <b>benşi</b> çok popüler oldu; afişlerde adları en üstte yazılıyordu ve sesli dönemde bile varlıklarını sürdürdüler. Kadın rollerini erkekler (<b>oyama</b>) oynuyordu, bu 1922'de sona erdi. Nikkatsu tekeli 1912'de kuruldu. Tokyo <b>gendai-geki</b> (günlük yaşam), Kyoto <b>cidai-geki</b> (dönem filmleri, samuraylar) çekti. 1923 Kanto depreminden sonra orta sınıfı anlatan <b>şomin-geki</b> doğdu.</div>
-  </div>
-
-  <details class="ask"><summary>Méliès ile Lumière'lerin sinemaya bakışını bir cümleyle karşılaştır.</summary>
-  <p>Lumière'ler kamerayı <b>dış dünyayı olduğu gibi kaydeden</b> bir araç olarak kullanıp belgeselci geleneği başlattı. Méliès ise stüdyoda hileler ve düzenlenmiş sahnelerle <b>gerçekliği değiştiren, düş gücüne dayalı kurmaca</b> geleneğini kurdu.</p></details>
+  <div class="note"><b>Çok sorulur:</b> Lumière = <b>belgeselci gelenek</b> (gerçeği kaydet). Méliès = <b>kurmaca gelenek</b> (gerçeği değiştir). Sinemayı kuşatan iki zıt eğilim budur.</div>
   <div class="flip" data-cards="2"></div>
-  <p class="pics">
-    <a href="https://commons.wikimedia.org/w/index.php?search=Le+Voyage+dans+la+Lune+1902" target="_blank" rel="noopener">Ay'a Seyahat kareleri</a>
-    <a href="https://commons.wikimedia.org/w/index.php?search=Melies+studio+Montreuil" target="_blank" rel="noopener">Méliès'in cam stüdyosu</a>
-    <a href="https://commons.wikimedia.org/w/index.php?search=nickelodeon+theater" target="_blank" rel="noopener">Nickelodeon salonları</a>
-    <a href="https://commons.wikimedia.org/w/index.php?search=Pathe+Freres+rooster+logo" target="_blank" rel="noopener">Pathé horozu</a>
-    <a href="https://commons.wikimedia.org/w/index.php?search=benshi+japanese+silent+film" target="_blank" rel="noopener">Benşi</a>
-  </p>
   <div class="films" data-w="2"></div>
 </div></section>
 
 <!-- HAFTA 3 -->
 <section class="band" id="h3"><div class="in">
-  <div class="inter"><div class="wk">Hafta 3 · Kitap s. 64–122</div><h2>Porter, Ince, Griffith: Sinema Kendini Kanıtlıyor</h2><p>Tek çekimden çekimlerin sürekliliğine, stüdyonun fabrikaya dönüşmesine ve kurgunun dramatik bir silaha dönüşmesine.</p></div>
-
+  <div class="inter"><div class="wk">Hafta 3 · s. 64–122</div><h2>Porter, Ince, Griffith</h2><p>Tek çekimden kurguya, stüdyodan fabrikaya.</p></div>
   <div class="galw"><div class="galh"><b>Görsel arşiv</b><div class="galnav"><button type="button" class="gp" aria-label="Önceki görsel">‹</button><button type="button" class="gn" aria-label="Sonraki görsel">›</button></div></div><div class="gal" tabindex="0" aria-label="Hafta 3 görselleri"><figure><img src="img/fireman.jpg" alt="Bir Amerikan İtfaiyecisinin Yaşamı: bindirmeyle yapılmış “rüya balonu”." loading="lazy" width="640" height="480"><figcaption>Bir Amerikan İtfaiyecisinin Yaşamı: bindirmeyle yapılmış “rüya balonu”.<small>Thomas Edison/Edwin S. Porter · Public domain · <a href="https://commons.wikimedia.org/wiki/File:LifeOfAnAmericanFiremanqq01_12_56qq00013.jpg" target="_blank" rel="noopener">Wikimedia</a></small></figcaption></figure><figure><img src="img/cabiria.jpg" alt="Cabiria afişi: İtalyan epiklerinin doruğu." loading="lazy" width="460" height="687"><figcaption>Cabiria afişi: İtalyan epiklerinin doruğu.<small>N. Morgello · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Cabiria_1914_poster_restored.jpg" target="_blank" rel="noopener">Wikimedia</a></small></figcaption></figure><figure><img src="img/intol.jpg" alt="Hoşgörüsüzlük (1916): devasa Babil seti ve figüranlar." loading="lazy" width="560" height="439"><figcaption>Hoşgörüsüzlük (1916): devasa Babil seti ve figüranlar.<small>Wisconsin Center for Film and Theater Research · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Griffith-intolerance.jpg" target="_blank" rel="noopener">Wikimedia</a></small></figcaption></figure></div></div>
-  <h3>Edwin S. Porter: kurgunun “atası”</h3>
-  <p>1869 doğumlu, Edison'ın kameramanı. Laboratuvarda Méliès'in hilelerini çözmeye çalışırken onun filmlerini inceledi. Kitaba göre Porter'ın asıl katkısı şu: <b>sinema tek bir “çekim”e değil, çekimlerin devamlılığına dayanır.</b> Adının öne çıkmasında, ABD endüstrisinin dünya pazarını ele geçirmesinin de payı vardır.</p>
-  <table class="stack">
-    <thead><tr><th>Film</th><th>Yenilik</th></tr></thead>
-    <tbody>
-      <tr><td><b>Bir Amerikan İtfaiyecisinin Yaşamı</b> (1902)</td><td>Edison arşivindeki eski haber filmi parçaları stüdyoda çekilen kurmacayla birleştirildi. Gerilim ve doruk noktası üzerine kurulu dramatik bir örgü kuruldu. Yedi sahnenin her biri <b>birden çok çekimden</b> oluşuyordu. Ortaya <b>filmsel bir zaman-mekân</b> ilişkisi çıktı ve seyirci itfaiyecilerle özdeşleşti. Açılışta bindirmeyle bir “rüya balonu” vardır.</td></tr>
-      <tr><td><b>Büyük Tren Soygunu</b> (1903)</td><td>14 sahne, gazete haberinden yola çıkan ve önceden planlanmış çekimler. Neden-sonuç ilişkili, doğrusal anlatı. <b>Paralel (çapraz) kurgu</b> kullanıldı. Dış çekimlerde <b>çevrinme</b> yapıldı. Ara yazı yoktur, çekimler doğrudan kesmeyle bağlanır. Zamandizinsel akıştan çıkılır: istasyona “hiç zaman geçmemiş gibi” geri dönülür. Son çekimde haydut Barnes kameraya ateş eder. <b>Western türünün öncüsü</b>dür ve Griffith'e kadar sinemacıların “mukaddes kitabı” oldu. Patent Şirketi bu filme bakarak standart uzunluğu 8–10 dakika olarak belirledi.</td></tr>
-      <tr><td>Tom Amca'nın Kulübesi (1903)</td><td>Tümüyle tiyatrovari, sinematografik yenilik yok. Bu yüzden Porter'ın yeniliklerinin bilinçli değil, <b>konuların zorlamasından</b> doğduğu düşünülür.</td></tr>
-      <tr><td><b>Sabıkalı</b> (1905)</td><td><b>Karşıt kurgu</b>: eski mahkûmun yoksulluğu ile zengin patronun yaşamı art arda gösterilir.</td></tr>
-      <tr><td><b>Kleptoman</b> (1905)</td><td><b>Paralel kurgu</b>: zengin kadın biblo çalar, yoksul kadın ekmek. Yargıç zengini salıverir. Sonsözde gözü bağlı Adalet'in terazisi altına doğru ağar, bant açılınca tek gözlü olduğu görülür. Bu <b>kavramsal kurgudur</b>: sinemanın bir eleştiri aracı olabileceğini gösterir.</td></tr>
-    </tbody>
-  </table>
-  <p class="note"><b>Büyük Tren Soygunu'nun sınırları:</b> çoğunlukla genel çekim kullanılır, kamera hâlâ göz hizasında karşıdan bakan bir izleyici gibidir. Çekim uzunluklarıyla kurulan bir ritim yoktur; gerilim olaydan ve oyuncuların hızından gelir.</p>
-
-  <h3>İtalyan epikleri (spectacle)</h3>
-  <p>Görkemli dekorlar ve kalabalık figüranlarla çekilen tarihî filmlerdir. <i>Roma'nın Fethi</i> (Alberini, 1905), <i>Pompei'nin Son Günleri</i> (Ambrosio, Torino, 1908), <b><i>Nereye? (Quo Vadis?)</i></b> (Guazzoni, 1912: binlerce figüran, gerçek aslanlar) ve <b><i>Cabiria</i></b> (Pastrone, 1913: 100.000 dolarlık rekor bütçe, dev setler arasında <b>yavaş kaydırmalar</b>). Fransızların <i>Kraliçe Elizabeth</i>'iyle birlikte bu filmler, seyircinin <b>uzun ve pahalı filmlere</b> ilgi göstereceğini kanıtladı. Griffith ve DeMille bu filmlerden etkilendi.</p>
-
-  <h3>3.1 Hollywood stüdyo sistemine doğru: Thomas Ince</h3>
-  <div class="grid2">
-    <div class="card"><b>Stüdyo sistemi</b><br>Bağımsızlar California'nın güneşinden ve esnek vergi sisteminden yararlanmak için Hollywood'a yerleşti. Film uzunluğu 1–2 makaradan 5–7 makaraya çıktı. Reklam kampanyaları, dağıtım zincirleri ve salon satın alma yarışı başladı. <b>Paket anlaşma (block booking)</b>: salon sahibi yıldızlı filmi gösterebilmek için stüdyonun sıradan filmlerini de almak zorundaydı. İlk Paramount uyguladı, ABD'de 1948'de yasaklandı. Sinema endüstrisi <b>yatay ve dikey tekelleşmeyi</b> tamamladı.</div>
-    <div class="card"><b>Thomas H. Ince</b> (1882)<br>Her şeyi bilen ve denetleyen <b>yapımcı-yönetmenin</b> ilk örneği. <b>Inceville</b>: gerçek kovboylar, at sürüleri, bir yerli kabilesi ve bir Batı kasabasıyla 700'ü aşkın nüfuslu bir stüdyo. Yapım birimleri kurdu; senaryo, yazar, yapım sorumlusu ve Ince birlikte <b>son ayrıntısına kadar hazırlanan çekim senaryosunu</b> belirledi. Yönetmen bu senaryoya bağlı bir <b>“memur”</b> oldu; son kurguyu Ince yaptı. Gerçekçi, romantizmsiz westernler çekti, yakın çekime az yer verdi. William S. Hart'ı yıldız yaptı (Fransızlar ona Rio Jim dedi). Pasifist filmi <i>Uygarlık</i> (1916). Hearst'ün yatında gizemli biçimde öldü.</div>
-  </div>
-
-  <h3>3.2 David Wark Griffith: sinemanın ilk ustası</h3>
-  <p>1875'te Kentucky'de doğdu, Güneyli ve muhafazakâr bir aileden geliyordu. Yazar olmak istiyordu, sinemaya geçim kaygısıyla ve gönülsüzce girdi (bir süre <b>Lawrence</b> takma adını kullandı). 1907'de Porter'ın <i>Kartal Yuvasından Kurtarılış</i> filminde oynadı. 1908'de Biograph'ta <i>Dollie'nin Maceraları</i>'nı çekti, 1909'da tek başına 141 kısa film yaptı.</p>
-  <ul class="tl">
-    <li><b class="y">1909</b><span><i>Issız Villa</i>: ilk <b>“son an kurtuluşu”</b> (Griffith tarzı son). <i>Buğday Spekülasyonu</i>: ekmek kuyruğundakiler aniden <b>donuk kare</b> ile durdurulup kapitalistlerin şölenine kesilir. Bu bir hile değil, <b>toplumsal yorumdur</b>.</span></li>
-    <li><b class="y">1911</b><span><i>Lonedale Telgrafçısı</i>: kamera trene yerleştirilir, kaydırma ile çevrinme birlikte kullanılır. <i>Enoch Arden</i> iki makaralıktı ama tekel kuralı yüzünden iki bölüm halinde gösterildi.</span></li>
-    <li><b class="y">1912</b><span><i>Domuz Çıkmazı Serserileri</i>: belgeselci havasıyla <b>gangster filminin ilk örneği</b>.</span></li>
-    <li><b class="y">1913</b><span><i>Bethulia'lı Judith</i>: ilk uzun filmi (4 makara). Biograph'tan ayrılıp Mutual'a geçti (1915'te Ince ve Sennett'le birlikte <b>Triangle</b> oldu).</span></li>
-    <li><b class="y">1915</b><span><b><i>Bir Ulusun Doğuşu</i></b>: 3 saat, 12 makara, roman uyarlaması. 100.000 dolar maliyet, yaklaşık 50 milyon dolar hasılat. Üç bölüm: İç Savaş öncesi ve savaş; Güneyli siyahların Kuzeyli bankerlerce kışkırtılması; Ku Klux Klan'ın saldırısı. <b>Irkçıdır</b>: Ayzenştayn onu “Ku Klux Klan için selüloitten bir anıt” diye niteledi. Dramatik yapı: sergileme, gerilim, gevşeme, yeni gerilim, çatışmanın zirvesi, son an kurtuluşu. Lincoln suikastı sahnesi hızlı kurgunun örneğidir (maskeler, ara yazılar, çekimler arası gidip gelme).</span></li>
-    <li><b class="y">1916</b><span><b><i>Hoşgörüsüzlük</i></b>: 4 öykü (İsa'nın çarmıha gerilişi, 1572 Aziz Bartelmi kıyımı, Babil'in düşüşü, modern öykü). Öyküleri <b>“beşik sallayan kadın”</b> kılavuz motifi birleştirir. Öyküler arasında zamandan zamana kesilir, tempo giderek hızlanır: <b>temaya dayalı kesme</b>. Sovyetler bunu “montaj”a dönüştürdü. Babil seti görkemliydi ama pasifist film ABD savaşa girerken ticari olarak başarısız oldu.</span></li>
-    <li><b class="y">1919–20</b><span><i>Örselenmiş Tomurcuklar</i> (sisli, stüdyoda yaratılmış Londra) ve <i>Doğuya İnen Yol</i> (buz kütleleri üzerinde son an kurtuluşu). Sonra <i>Fırtınanın Öksüzleri</i> (1922). İki sesli filmden sonra (<i>Mücadele</i>, 1931) endüstrinin dışına itildi ve 1948'de öldü.</span></li>
+  <div class="card"><b>Özet.</b> <b>Porter</b> öykünün çekimlerin kurgulanmasıyla anlatılabileceğini gösterdi. <b>Ince</b> stüdyoyu bir fabrika gibi örgütledi. <b>Griffith</b> yakın çekim, çapraz kurgu ve son an kurtuluşuyla Amerikan film dilini kurdu. Sonuç: Hollywood stüdyo sistemi.</div>
+  <h3>Porter: kurgunun atası</h3>
+  <ul class="k">
+    <li><b><i>Bir Amerikan İtfaiyecisinin Yaşamı</i> (1902):</b> eski haber görüntüleri ile kurmacayı birleştirdi; her sahne birden çok çekimden oluşur. Ortaya filmsel bir zaman çıkar.</li>
+    <li><b><i>Büyük Tren Soygunu</i> (1903):</b> 14 sahne, <b>paralel kurgu</b>, kaçış ve takip, ara yazı yok. <b>Western türünün öncüsü</b>. Sınırı: hep genel çekim, kamera göz hizasında.</li>
+    <li><b><i>Sabıkalı</i> (1905):</b> <b>karşıt kurgu</b> (yoksul eski mahkûm ile zengin patron).</li>
+    <li><b><i>Kleptoman</i> (1905):</b> paralel kurgu ve sonda tek gözlü Adalet: <b>kavramsal kurgu</b>, toplumsal eleştiri.</li>
   </ul>
-  <h3>Griffith'in filmsel anlatıma katkıları (açık uçlu soru garantisi)</h3>
+  <h3>Hollywood ve Ince</h3>
+  <ul class="k">
+    <li><b>İtalyan epikleri</b> (<i>Quo Vadis?</i> 1912, <i>Cabiria</i> 1913): seyircinin uzun ve pahalı filmlere de gideceğini kanıtladı.</li>
+    <li><b>Stüdyo sistemi:</b> yapım, dağıtım ve gösterim tek elde (dikey tekel). <b>Paket anlaşma (block booking):</b> yıldızlı filmle birlikte sıradan filmleri de kiralatmak.</li>
+    <li><b>Thomas Ince:</b> ilk <b>yapımcı-yönetmen</b>. Inceville stüdyosu, son ayrıntısına kadar hazırlanan çekim senaryosu. Yönetmen bu senaryoyu uygulayan bir “memur” olur.</li>
+  </ul>
+  <h3>Griffith: sinemanın ilk ustası</h3>
   <div class="grid2">
-    <div class="card"><b>Çekim ölçekleri ve yakın çekim:</b> çekim ölçeği sahnenin duygusal niteliğine göre seçilir. Anahtar deliğinden bakan göz, kanlı ağız, kirpikteki buz gibi ayrıntı çekimler dikkati yönlendirir ve anlatımda tasarruf sağlar. Yapımcıların “Halk bir oyuncunun yarısına para vermez!” itirazı böylece çürüdü.</div>
-    <div class="card"><b>Kurgu:</b> çapraz ve paralel kurgu, son an kurtuluşu ve kovalamaca. Eylemin süresini artık gerçek yaşam değil kurgu belirler; ortaya <b>filmsel zaman</b> çıkar. Temaya dayalı kesme Sovyet montajının habercisidir. Griffith'in kuramı yoktu, sezgiyle çalıştı.</div>
-    <div class="card"><b>Kamera hareketi:</b> duygusal etkiyi artırmak için kullanan ilk yönetmendir. <b>Hareket transferi</b> yanılsaması yaratır. Babil sahnelerinde vinç ve balondan çekim yaptı, hızlı ileri kaydırmayla zoom etkisi elde etti.</div>
-    <div class="card"><b>Işık:</b> anahtar ışık, arka ışık, altaçılı aydınlatma; alçak aydınlatmaya “<b>Rembrandt aydınlatması</b>” denir. İlk gece çekimleri. Maske, iris, kararma-açılma, yumuşak odak, renklendirme ve donuk kareyi bilinçli kullanan ilk kişi.</div>
-    <div class="card"><b>Oyunculuk ve yıldız sistemi:</b> abartısız, doğal sinema oyunculuğu ve uzun provalar (senaryosuz çalıştı, notları cebindeydi). Oyuncularını sözleşmeyle bağlaması <b>yıldız sisteminin</b> temelini attı (Lillian Gish, Mary Pickford).</div>
-    <div class="card"><b>İdeoloji:</b> püriten ve muhafazakâr bir bakış: iyi-kötü keskin ayrılır, masum genç kız saldırgan kötü erkeğe karşıdır. Kadınlar ve siyahlar eşitsiz temsil edilir. Toplumsal eleştiri yoluyla düzeni yeniden üreten Amerikan sinemasının ilk örnekleridir. Melodram kalıbına (Belasco) dayanır. Kameramanı Billy Bitzer'dir.</div>
+    <div class="card"><b>Önemli filmleri</b><ul class="k" style="margin:6px 0 0;padding-left:18px">
+      <li><i>Issız Villa</i> (1909): ilk son an kurtuluşu</li>
+      <li><i>Buğday Spekülasyonu</i> (1909): donuk kareyle toplumsal yorum</li>
+      <li><i>Domuz Çıkmazı Serserileri</i> (1912): ilk gangster filmi örneği</li>
+      <li><b><i>Bir Ulusun Doğuşu</i> (1915)</b>: 3 saat, dev gişe, ama <b>ırkçı</b> (KKK'yı kahraman gösterir)</li>
+      <li><b><i>Hoşgörüsüzlük</i> (1916)</b>: 4 çağdan 4 öykü, temaya dayalı kurgu; gişede başarısız</li></ul></div>
+    <div class="card"><b>Film diline katkıları</b><ul class="k" style="margin:6px 0 0;padding-left:18px">
+      <li>Çekim ölçeğini duyguya göre seçti; <b>yakın ve ayrıntı çekim</b></li>
+      <li><b>Çapraz kurgu</b> ve son an kurtuluşu, filmsel zaman</li>
+      <li><b>Temaya dayalı kesme</b>: Sovyet montajının habercisi</li>
+      <li>Duygusal etki için <b>kamera hareketi</b></li>
+      <li>Işık: Rembrandt aydınlatması, ilk gece çekimleri</li>
+      <li>Doğal oyunculuk, prova; <b>yıldız sisteminin</b> temeli</li></ul></div>
   </div>
-  <details class="ask"><summary>Porter'ın paralel kurgusu ile Griffith'in temaya dayalı kesmesi arasındaki fark ne?</summary>
-  <p>Porter'da (<i>Büyük Tren Soygunu</i>) paralel kurgu <b>aynı öykünün eşzamanlı iki eylemini</b> (kaçan haydutlar ve takip ekibi) bağlar; amaç gerilim ve sürekliliktir. Griffith <i>Hoşgörüsüzlük</i>'te <b>farklı çağlardaki dört öyküyü</b> zaman ve mekân devamlılığını tümüyle bırakarak ortak bir tema (hoşgörüsüzlük) etrafında kesip birleştirir. Bu kavramsaldır ve Sovyet montajının çıkış noktasıdır.</p></details>
+  <details class="ask"><summary>Porter'ın paralel kurgusu ile Griffith'in Hoşgörüsüzlük'teki kurgusu arasındaki fark ne?</summary>
+  <p>Porter aynı öykünün <b>aynı anda olan iki eylemini</b> art arda gösterir (kaçan haydutlar ve takip ekibi); amaç gerilimdir. Griffith <b>farklı çağlardaki dört öyküyü</b> ortak bir tema (hoşgörüsüzlük) etrafında keser; zaman ve mekân bağı yoktur, bağ fikirdir. Sovyetler bunu “montaj”a dönüştürdü.</p></details>
   <div class="flip" data-cards="3"></div>
-  <p class="pics">
-    <a href="https://commons.wikimedia.org/w/index.php?search=The+Great+Train+Robbery+1903" target="_blank" rel="noopener">Büyük Tren Soygunu kareleri</a>
-    <a href="https://commons.wikimedia.org/w/index.php?search=Intolerance+Babylon+set" target="_blank" rel="noopener">Hoşgörüsüzlük, Babil seti</a>
-    <a href="https://commons.wikimedia.org/w/index.php?search=Cabiria+1914" target="_blank" rel="noopener">Cabiria</a>
-    <a href="https://commons.wikimedia.org/w/index.php?search=Inceville" target="_blank" rel="noopener">Inceville</a>
-  </p>
   <div class="films" data-w="3"></div>
 </div></section>
 
 <!-- HAFTA 4 -->
 <section class="band" id="h4"><div class="in">
-  <div class="inter"><div class="wk">Hafta 4 · Kitap s. 123–150</div><h2>Sessiz Güldürünün Parlak Dönemi</h2><p>Söz olmayınca güldürü bedende, nesnede ve kovalamacada arandı. Uçuşan pastalardan toplumsal satire.</p></div>
-
-  <div class="galw one"><div class="galh"><b>Görsel arşiv</b></div><div class="gal" tabindex="0" aria-label="Hafta 4 görselleri"><figure><img src="img/keystone.jpg" alt="Keystone stüdyoları (Edendale, Los Angeles): Sennett&#x27;in güldürü fabrikası." loading="lazy" width="560" height="447"><figcaption>Keystone stüdyoları (Edendale, Los Angeles): Sennett&#x27;in güldürü fabrikası.<small>Bilinmiyor · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Keystone_Studios_(00069483).jpg" target="_blank" rel="noopener">Wikimedia</a></small></figcaption></figure></div></div>  <p>Kitaba göre güldürmek ağlatmaktan zordur, çünkü mizah kişisel, yerel ve kültüreldir. Yine de sessiz dramların çoğu bugün “hatır için” izlenirken sessiz güldürülere hâlâ kahkahayla gülünür. İlk gülüt <i>Bahçıvanın Sulanışı</i>'dır: ıslanmak acı vermediği sürece güç durumda kalmak komiktir. Altın çağ 1910'lar ve 1920'lerde Amerikan filmleriyle yaşandı.</p>
-  <table class="stack">
-    <thead><tr><th>Tür</th><th>Tanım</th><th>Kimde?</th></tr></thead>
+  <div class="inter"><div class="wk">Hafta 4 · s. 123–150</div><h2>Sessiz Güldürü</h2><p>Söz yokken güldürü bedende, nesnede ve kovalamacada arandı.</p></div>
+  <div class="galw one"><div class="galh"><b>Görsel arşiv</b></div><div class="gal" tabindex="0" aria-label="Hafta 4 görselleri"><figure><img src="img/keystone.jpg" alt="Keystone stüdyoları (Edendale, Los Angeles): Sennett&#x27;in güldürü fabrikası." loading="lazy" width="560" height="447"><figcaption>Keystone stüdyoları (Edendale, Los Angeles): Sennett&#x27;in güldürü fabrikası.<small>Bilinmiyor · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Keystone_Studios_(00069483).jpg" target="_blank" rel="noopener">Wikimedia</a></small></figcaption></figure></div></div>
+  <div class="card"><b>Özet.</b> İlk gülüt Lumière'lerin <i>Bahçıvanın Sulanışı</i>'dır. Altın çağ 1910–1920'lerin Amerikasıdır. <b>Sennett</b> uçuşan pastalı kaba güldürüyü, <b>Chaplin</b> hüzünlü toplumsal satiri getirdi. <b>Lloyd</b> öyküye ve gerilime, <b>Keaton</b> ifadesiz yüze dayandı.</div>
+  <h3>Sennett ve Chaplin karşılaştırması (sınav sorusu!)</h3>
+  <table>
+    <thead><tr><th></th><th>Mack Sennett</th><th>Charlie Chaplin</th></tr></thead>
     <tbody>
-      <tr><td><b>Kaba güldürü (slapstick)</b></td><td>Vodvil ve sirkten gelir, harekete ve görselliğe dayanır. Adı komedyenlerin birbirine vurduğu, ses çıkaran bir değnekten gelir. Burlesk'ten etkilenmiştir.</td><td>Mack Sennett (Keystone)</td></tr>
-      <tr><td><b>Durum güldürüsü</b></td><td>Komik etkiyi karakterden değil, şaşırtıcı biçimde ortaya çıkan durumdan üretir.</td><td>Sennett'in sonraki filmleri</td></tr>
-      <tr><td><b>Satir</b></td><td>Toplumun ve temsilcilerinin eksiklerini alaya alır. Gerçekçidir, değer yargılarına ve kurumlara uzanır.</td><td>Chaplin</td></tr>
+      <tr><td><b>Tür</b></td><td>Kaba güldürü (slapstick)</td><td>Satir</td></tr>
+      <tr><td><b>İnsan</b></td><td>“Mekanik insan”: acı çekmez, ölmez</td><td>“Küçük adam” (Şarlo): duyguları olan yoksul</td></tr>
+      <tr><td><b>Teknik</b></td><td>Hızlı kurgu, kovalamaca, hızlandırılmış ve ters hareket</td><td>Uzun tek çekim, pandomim, nesnelerle güldürü</td></tr>
+      <tr><td><b>Polis</b></td><td>Keystone Polisleri: sarsak, zararsız</td><td>Gerçekten korkulacak tipler</td></tr>
+      <tr><td><b>Amaç</b></td><td>Anlık kahkaha</td><td>Toplumsal eleştiri; komedi bir araç</td></tr>
     </tbody>
   </table>
-
-  <h3>4.1 Mack Sennett: kaba güldürünün ustası</h3>
+  <h3>Mutlaka bil</h3>
   <ul class="k">
-    <li>Asıl adı Michael Sinnott, 1880'de Kanadalı işçi ailesinde doğdu. Biograph'ta Griffith'ten ve kameraman Bitzer'den kurguyu öğrendi. 1912'de <b>Keystone</b>'un başına geçti.</li>
-    <li><b>“Mekanik insan”</b>: esnekliği olmayan, çevresine uyum sağlayamayan, ama <b>acı çekmeyen ve ölmeyen</b> insan. Muz kabuğuna basar, düşer, kalkar, yoluna devam eder. Gülütler tespih taneleri gibi art arda dizilir, zıtlıklar ve tekrar kullanılır (“bir düşüş komikse beş düşüş daha komiktir”).</li>
-    <li><b>Keystone Polisleri</b>: beceriksizce koşuşan, yerlerde yuvarlanan, kurşunu “pıt” diye yere düşen polisler. Filmler iki kişiyle başlar, kovalamaca bütün kente yayılır ve herkes suya düşerek biter.</li>
-    <li>Çalışma yöntemi: kamera ekipleri gazeteci gibi gerçek olayları (yıkılan bina, uçan balon) çeker, üzerine gülüt eklenir; filmler 3 günde biterdi, ilk yıl 140 kısa güldürü çıktı. Sennett kurguyu sallanan sandalyesinde yapardı: <b>kahkahası durunca kesme</b> yapılırdı.</li>
-    <li>Teknikler: yavaşlatılmış, hızlandırılmış ve <b>geriye</b> hareket, düşük devirde çekim (sarsak hareket), şaşırtıcı açılar. Sessizliğin yapay ortamını güldürünün zemini yaptı. Fransızlar onun filmlerini <b>gerçeküstücü ve avangard</b> buldu.</li>
-    <li><i>Tillie'nin Kırık Aşkı</i> (1914, Chaplin de oynar), ünlü filmlerin parodileri (paralel kurguya dayalı son an kurtuluşunu tiye alır). 1937'de özel Oscar aldı. Ses gelince kaba güldürü canlılığını yitirdi, seyirci satire yöneldi.</li>
+    <li><b>Sennett:</b> Keystone stüdyosu (1912), <i>Tillie'nin Kırık Aşkı</i> (1914). Kurguyu Griffith'ten öğrendi.</li>
+    <li><b>Şarlo</b> 1914'te Keystone'da doğdu: dar ceket, bol pantolon, melon şapka, baston. Kameraya bakıp seyirciyle bağ kurar.</li>
+    <li><b>Chaplin'in filmleri:</b> <i>Göçmen</i> (1917), <i>Yumurcak</i> (1921, ilk uzun filmi), <i>Altına Hücum</i> (1925), <i>Asri (Modern) Zamanlar</i> (1936: makine ve yabancılaşma satiri).</li>
+    <li>Chaplin 1919'da Pickford, Fairbanks ve Griffith'le <b>United Artists</b>'i kurdu. Sese uzun süre karşı çıktı.</li>
+    <li><b>Lloyd:</b> gözlüklü orta sınıf genç; öyküyü ve gerilimi güldürüye kattı. <b>Keaton:</b> gülümsemeyen yüz, denetimli genç adam.</li>
+    <li><b>Hays Office (1922):</b> Hollywood'un kendi kendini sansürlediği kurum.</li>
   </ul>
-
-  <h3>4.2 Charlie Chaplin: komedi saygınlık kazanıyor</h3>
-  <p>Chaplin <b>mekanik insanın yerine yaşayan sıradan insanı</b> koydu ve komediyi bir amaç olmaktan çıkarıp bir <b>araç</b> yaptı. 1889'da Londra'da doğdu; çocukluğu yoksulluk ve yetimhanede geçti, 8 yaşında profesyonel oldu. 1912'deki Amerika turnesinde Sennett onu fark etti.</p>
-  <ul class="tl">
-    <li><b class="y">1913–14</b><span>Keystone: <i>Boğaz Tokluğuna</i>'da züppe İngiliz “kötü adam”ı oynadı. <i>Venedik'te Yumurcakların Otomobil Yarışı</i>'nda arkadaşlarından topladığı giysilerle <b>“küçük adam” (Şarlo)</b> doğdu: dar ceket, bol pantolon, melon şapka, baston, bıyık. Kameraya dönüp bakarak seyirciyle bağ kurdu. <i>Yağmura Yakalanmış</i> (1914) ilk yönettiği film oldu. İlk yılda 35 film.</span></li>
-    <li><b class="y">1915</b><span>Essanay'de 14 film. <i>Serseri</i> (The Tramp): karakter ilk kez hüzün ve satirle olgunlaştı.</span></li>
-    <li><b class="y">1916–17</b><span>Mutual'da 12 film: <i>Göçmen</i>, <i>Kolay Yol</i>.</span></li>
-    <li><b class="y">1919</b><span>Pickford, Fairbanks ve Griffith'le <b>United Artists</b>'i kurdu.</span></li>
-    <li><b class="y">1921–28</b><span><i>Yumurcak</i> (ilk uzun filmi, First National), <i>Altına Hücum</i> (1925), <i>Sirk</i> (1928, özel Oscar).</span></li>
-    <li><b class="y">1931–36</b><span>Sesli filme uzun süre karşı çıktı (pandomime ters düşüyordu). Sesi müzik ve efekt olarak kullandı: <i>Şehir Işıkları</i>, <b><i>Asri (Modern) Zamanlar</i></b> (1936). İkincisi makinelerin içinde kaybolan, sistemin dişlisi olarak <b>yabancılaşan insanı</b> anlatan “dört dörtlük bir satir”dir.</span></li>
-    <li><b class="y">1940–77</b><span><i>Büyük Diktatör</i> küçük adamın sonu oldu. <i>Mösyö Verdu</i> (1947) boykot edildi. Komünizm suçlaması ve Amerikan Aleyhtarı Faaliyetler Komitesi süreci: 1952'de İsviçre'ye yerleşti. 1972'de ikinci özel Oscar, 1975'te “Sir” unvanı, 1977'de öldü.</span></li>
-  </ul>
-  <div class="grid2">
-    <div class="card"><b>Şarlo karakteri:</b> üst sınıfa özenen avare bir yoksuldur. Kibar olmaya çabalar ama hep güç duruma düşer, yine de önce bastonunu ve şapkasını düzeltir. Kurnaz ama sıcak ve yardımseverdir; narin kadınları korur. Filmlerin sonunda yeniden yollara düşer: “mutlu son” çoğu kez bir rüyadır. Bu yüzden komedisi <b>hüzünlüdür</b>.</div>
-    <div class="card"><b>Biçem:</b> Sennett'in tersine teknik en aza iner. 3–5 dakikalık durumlar <b>kesmesiz uzun çekimlerle</b> verilir, pandomim ve beden dili öne çıkar. Kamera göz hizasındadır, çoğunlukla toplu ve boy çekim kullanılır. <b>Nesneler</b> hem güldürür hem karakteri tanıtır (<i>Banka</i>'daki vantilatör, <i>Altına Hücum</i>'da haşlanmış ayakkabı ve ekmek dansı). Anlam çoğunlukla mizansenden çıkar; <i>Göçmen</i>'de Özgürlük Anıtı'ndan göçmenlerin bağlanmasına geçiş ise yorum yapan bir <b>kurgudur</b>.</div>
-  </div>
-  <div class="note"><b>Hays Office (1922):</b> Hollywood skandallarından sonra stüdyolar siyasi müdahaleyi önlemek için <b>kendi kendini denetlemeye</b> karar verdi. MPPDA kuruldu, başına Will Hays getirildi. 1930'larda yazılı Yapım Kuralları (“The Code”) çıktı; 1968'de yerini sınıflama sistemi aldı.</div>
-
-  <h3>Harold Lloyd ve Buster Keaton</h3>
-  <div class="grid2">
-    <div class="card"><b>Harold Lloyd (kitapta):</b> yuvarlak gözlüklü, düzgün giyimli, gülümseyen <b>orta sınıf genç adam</b>. Sirkten kalma serseri-palyaço tipine son verip <b>öykünün önemini</b> kanıtladı ve <b>gerilimi</b> komik öğe yaptı. 1920'lerin iyimser, sınıf atlama rüyalarına uygun başarı öyküleri anlattı; Chaplin'in en güçlü rakibi oldu.<br><span class="tag p" style="margin-top:8px">Kitap dışı ek</span> En ünlü sahnesi: <i>Safety Last!</i> (1923) filminde gökdelen saatine asılması.</div>
-    <div class="card"><b>Buster Keaton (kitapta):</b> <b>ifadesiz, gülümsemeyen yüzü</b> ve kıpırdamayan dudaklarıyla <b>mağrur, denetimli genç adam</b> tipini yarattı. Seyirciye bir yanılsama yaşadığını hatırlatan gülütler kullandı.<br><span class="tag p" style="margin-top:8px">Kitap dışı ek</span> Lakabı “The Great Stone Face”. <i>Sherlock Jr.</i> (1924, perdenin içine giren makinist: tam bir sinema-üstü oyun) ve <i>The General</i> (1926) en bilinen filmleri. Tehlikeli gösterileri kendisi yapardı.</div>
-  </div>
-  <details class="ask"><summary>Sennett ile Chaplin'in güldürü anlayışını 3 maddede karşılaştır.</summary>
-  <p>(1) <b>İnsan:</b> Sennett'te kişiliksiz, acı çekmeyen “mekanik insan”; Chaplin'de duyguları ve arzuları olan sıradan “küçük adam”. (2) <b>Teknik:</b> Sennett hızlı kurgu, hızlandırılmış ya da ters hareket ve kovalamacayla çalışır; Chaplin uzun tek çekim, pandomim ve nesnelerle. (3) <b>Amaç:</b> Sennett'te anlık kahkaha (kaba güldürü); Chaplin'de toplumsal eleştiri ve hüzün (satir), yani komedi bir araçtır. Polisleri bile farklıdır: Sennett'inkiler tehlikesiz ve sarsak, Chaplin'inkiler gerçekten korkulacak tiplerdir.</p></details>
   <div class="flip" data-cards="4"></div>
-  <p class="pics">
-    <a href="https://commons.wikimedia.org/w/index.php?search=Keystone+Cops" target="_blank" rel="noopener">Keystone Polisleri</a>
-    <a href="https://commons.wikimedia.org/w/index.php?search=Modern+Times+1936+poster" target="_blank" rel="noopener">Modern Zamanlar afişleri</a>
-    <a href="https://commons.wikimedia.org/w/index.php?search=Safety+Last+1923" target="_blank" rel="noopener">Safety Last! (Lloyd)</a>
-    <a href="https://commons.wikimedia.org/w/index.php?search=The+General+1926+Keaton" target="_blank" rel="noopener">The General (Keaton)</a>
-  </p>
   <div class="films" data-w="4"></div>
 </div></section>
 
 <!-- HAFTA 5 -->
 <section class="band" id="h5"><div class="in">
-  <div class="inter"><div class="wk">Hafta 5 · Kitap s. 151–160</div><h2>1920'lerde Alman Sineması: Giriş</h2><p>Savaştan yenik çıkmış bir ülkede kader, ölüm, suç ve “ben”in derinlikleri; çarpık dekorlar ve derin gölgeler.</p></div>
-
-  <div class="galw one"><div class="galh"><b>Görsel arşiv</b></div><div class="gal" tabindex="0" aria-label="Hafta 5 görselleri"><figure><img src="img/prag.jpg" alt="Prag&#x27;lı Öğrenci (1913) afişi; başrolde Paul Wegener." loading="lazy" width="560" height="892"><figcaption>Prag&#x27;lı Öğrenci (1913) afişi; başrolde Paul Wegener.<small>Zajac/Zajak (?-?). · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Paul_Wegener_als_Student_von_Prag,_Filmplakat_1913.jpg" target="_blank" rel="noopener">Wikimedia</a></small></figcaption></figure></div></div>  <h3>Dışavurumculuk (ekspresyonizm) nedir?</h3>
-  <p>Sanatçının ruhsal heyecanını, zihinsel tedirginliğini renk, çizgi, düzlem ve kütle aracılığıyla <b>dışa vurduğu</b> akımdır. Rönesans'tan beri gelen “doğaya uygun betimleme” anlayışından kopar; denge ve güzellik yerine <b>biçim bozmaya</b> başvurur. Sinemada en etkili olduğu dönem <b>1919–1923</b>'tür. Görsel belirtileri şunlardır:</p>
-  <div class="grid2">
-    <div class="card">Stilize edilmiş, bozulup çarpıtılmış <b>set tasarımı</b> (stüdyo ve sanat yönetmeni önem kazanır)</div>
-    <div class="card"><b>Alışılmamış kamera açıları</b> ve derin gölgeler yaratan yapay aydınlatma</div>
-    <div class="card"><b>Stilize oyunculuk</b>; temalarda kader, ölüm, suç, “ben”, ikizlik, şeytanla anlaşma</div>
-    <div class="card">Neden? Yenilgi, enflasyon, güvensizlik; psikanalizin “iç dünya” kavramı; güncel sorunlardan <b>kaçış</b></div>
-  </div>
-  <div class="note"><b>Max Reinhardt etkisi:</b> dönemin yönetmen ve oyuncularının çoğu onun öğrencisiydi. Aydınlatmada öndeki figürleri siluet halinde vermek, ortada yoğun ışık kullanıp arkayı karanlıkta bırakmak onun buluşudur. Küçük salonda içten bir üslupla oynanan <b>oda tiyatrosu</b> (Kammerspiel) da filmleri etkiledi. Fritz Lang kendileri için “Naziler gelene dek <b>bir uyurgezer gibi</b> görüntülerin peşinden koştuk” der.</div>
-  <h3>5.1 1920'lere dek Alman sineması</h3>
-  <ul class="tl">
-    <li><b class="y">1895</b><span>1 Kasım'da Skladanowsky kardeşlerin ücretli gösterisi yapıldı; 1896'da ilk salon açıldı.</span></li>
-    <li><b class="y">1910–12</b><span>Projection-AG Union, Film d'Art'ı örnek aldı ve <b>Reinhardt</b>'la işbirliği yaptı; aydın kesimin bakışı değişti. 1911'de Asta Nielsen ve Urban Gad transfer edildi. Merkez Dresden'den Berlin'e taşındı, 1912'de Dreyer de geldi. Danimarka ve İsveç etkisi ciddi temaları getirdi.</span></li>
-    <li><b class="y">1913</b><span><b><i>Prag'lı Öğrenci</i></b> (Stellan Rye, başrolde Paul Wegener): aynadaki yansısını şeytana satıp sınıf atlamak isteyen öğrenci sonunda yansısını, yani kendini vurur. Konusu <b>“ben”, ikizlik</b> ve Faust temasıdır, “iki Almanya” (yöneticiler ve orta sınıf) çelişkisine de göndermedir.</span></li>
-    <li><b class="y">1914</b><span><b><i>Golem</i></b> (Henrik Galeen ve Wegener, görüntü yönetmeni Karl Freund): Prag'daki Yahudi efsanesine dayanır. Canlandırılan kil heykel reddedilince yakıp yıkar. Eğik duvarlı getto dekoru vardır: <b>dışavurumcu eğilimin ilk örneklerinden</b>.</span></li>
-    <li><b class="y">1914–18</b><span>Savaşta yabancı film ithali yasaklandı, yerli üretim gelişti. Hükümet propaganda için şirketleri destekledi.</span></li>
-    <li><b class="y">1916</b><span><i>Homunculus'un İntikamı</i> (Otto Rippert, 6 bölüm): sevgi arayan, reddedilince diktatör olan robot. Golem ve Homunculus'un aşağılık duygusu, yenik Alman toplumunun ruh halini temsil eder.</span></li>
-    <li><b class="y">1917</b><span><b>UFA</b> (Universum Film AG) kuruldu: büyük şirketler devlet desteğiyle tek çatıda toplandı. Arkasında Merkez Bankası, AEG ve Krupp vardı. 1920'lerde Hollywood'la rekabet edebilen tek kuruluştu. 1923'te Decla-Bioscope'la birleşti, 1927'de borç içinde bir Nazi sempatizanınca kurtarıldı ve 1937'de devletleştirildi.</span></li>
+  <div class="inter"><div class="wk">Hafta 5 · s. 151–160</div><h2>Alman Sinemasına Giriş</h2><p>Kader, korku, ikizlik ve “ben”: dışavurumculuğun habercileri.</p></div>
+  <div class="galw one"><div class="galh"><b>Görsel arşiv</b></div><div class="gal" tabindex="0" aria-label="Hafta 5 görselleri"><figure><img src="img/prag.jpg" alt="Prag&#x27;lı Öğrenci (1913) afişi; başrolde Paul Wegener." loading="lazy" width="560" height="892"><figcaption>Prag&#x27;lı Öğrenci (1913) afişi; başrolde Paul Wegener.<small>Zajac/Zajak (?-?). · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Paul_Wegener_als_Student_von_Prag,_Filmplakat_1913.jpg" target="_blank" rel="noopener">Wikimedia</a></small></figcaption></figure></div></div>
+  <div class="card"><b>Dışavurumculuk</b> (1919–1923 en etkili dönemi): sanatçının iç dünyasını <b>biçim bozarak</b> dışa vurması. Sinemada çarpık dekorlar, keskin ışık-gölge, alışılmamış açılar ve stilize oyunculuk demek. Arkasında savaş yenilgisi, kriz, psikanaliz ve Max Reinhardt'ın tiyatrosu var.</div>
+  <h3>Mutlaka bil</h3>
+  <ul class="k">
+    <li><b>1 Kasım 1895:</b> Skladanowsky kardeşler Berlin'de Lumière'lerden önce gösterim yaptı.</li>
+    <li><b><i>Prag'lı Öğrenci</i> (1913, Stellan Rye; başrol Paul Wegener):</b> aynadaki yansımasını şeytana satan öğrenci. Konusu ikizlik ve “ben”.</li>
+    <li><b><i>Golem</i> (1914, Galeen ve Wegener):</b> canlanan kil heykel; eğik dekor. <b>Dışavurumculuğun ilk örneklerinden</b>.</li>
+    <li><b>UFA (1917):</b> devlet destekli dev Alman film şirketi, Hollywood'un tek ciddi rakibi.</li>
+    <li>Kapsam dışı ama adını bil: <i>Dr. Caligari'nin Muayenehanesi</i> (1919), <i>Metropolis</i> (1927).</li>
   </ul>
-  <div class="card" style="border-style:dashed">
-    <b>Kapsam dışı önizleme (s. 161 ve sonrası; F5'te geçtiği için bil):</b> Altın çağ 1919–1927'dir (1933'e kadar uzatılabilir). <i>Dr. Caligari'nin Muayenehanesi</i> (Robert Wiene, 1919) bu dönemi simgeleyen, boyanmış çarpık dekorlu filmdir. Fritz Lang'ın <i>Metropolis</i>'i (1927), Murnau'nun “özgürleşen kamerası” ve Pabst'ın Freudyen “sokak filmleri” sonraki sayfalarda. Vizede yalnızca adlarını tanıman yeterli olabilir; final için tam çalış.
-  </div>
   <div class="flip" data-cards="5"></div>
-  <p class="pics">
-    <a href="https://commons.wikimedia.org/w/index.php?search=Der+Student+von+Prag+1913" target="_blank" rel="noopener">Prag'lı Öğrenci</a>
-    <a href="https://commons.wikimedia.org/w/index.php?search=Der+Golem+1915" target="_blank" rel="noopener">Golem</a>
-    <a href="https://commons.wikimedia.org/w/index.php?search=Das+Cabinet+des+Dr.+Caligari" target="_blank" rel="noopener">Caligari dekorları</a>
-  </p>
   <div class="films" data-w="5"></div>
 </div></section>
 
@@ -567,6 +409,7 @@ footer{padding-bottom:110px}
   <div class="inter" style="box-shadow:0 0 0 6px var(--film),0 0 0 7px #ff8a7e inset"><div class="wk">Sınav laboratuvarı</div><h2>Kendini Sına</h2><p>Klasik (çoktan seçmeli), doğru-yanlış ve açık uçlu sorular. Klasikte cevaplar anında kontrol edilir; açık uçluda önce kendin yaz, sonra cevap anahtarındaki maddeleri işaretleyip kendine puan ver.</p></div>
   <div class="tabs" id="tabs" role="group" aria-label="Soru türü">
     <button type="button" data-t="mc" aria-pressed="true">Klasik (çoktan seçmeli)</button>
+    <button type="button" data-t="ik" aria-pressed="false">Kim neyin ilki?</button>
     <button type="button" data-t="tf" aria-pressed="false">Doğru / Yanlış</button>
     <button type="button" data-t="op" aria-pressed="false">Açık uçlu</button>
   </div>
@@ -627,9 +470,7 @@ sb.addEventListener('click',()=>{disc.classList.toggle('paused');sb.textContent=
 /* thaumatrope */
 $('#thau').addEventListener('click',e=>e.currentTarget.classList.toggle('go'));
 
-/* muybridge */
-let c='',w='';for(let i=0;i<24;i++){const x=24+i*28;c+=`<rect x="${x}" y="22" width="20" height="16" rx="2" fill="var(--ink)"/><circle cx="${x+10}" cy="40" r="4" fill="var(--red)"/>`;w+=`<line x1="${x+10}" y1="44" x2="${x+10}" y2="118" stroke="var(--mut)" stroke-dasharray="3 3"/>`}
-$('#cams').innerHTML=c;$('#wires').innerHTML=w;
+
 
 /* flip cards */
 const CARDS={
@@ -686,6 +527,15 @@ $$('[data-w]').forEach(el=>{const w=+el.dataset.w;el.innerHTML='<p style="margin
 const C=[["1830","Plateau: Phenakistoscope"],["1837","Daguerreotype"],["1872–77","Muybridge at deneyi"],["1877","Reynaud: Praxinoscope"],["1882","Marey: fotoğrafik tüfek"],["1887","Goodwin: selüloit patenti; Animal Locomotion"],["1888","Edison & Dickson: Kinetoscope"],["1892","Reynaud: Optik Tiyatro"],["1 Kas 1895","Skladanowsky: Berlin gösterisi"],["28 Ara 1895","Lumière: Grand Café, ilk genel gösterim"],["1896","Edison: Vitascope; Méliès: Bioscope"],["1897","Paris pazar yangını"],["1898","Méliès: durdur-çek keşfi"],["1900","Méliès: Kül Kedisi; Brighton Okulu"],["1902","Méliès: Ay'a Seyahat; Porter: İtfaiyeci; Electric salonu"],["1903","Porter: Büyük Tren Soygunu"],["1905","Nickelodeon; Porter: Sabıkalı, Kleptoman"],["1906–07","Nordisk; Svenska Bio"],["1908","Patent Şirketi tekeli; Film d'Art; Griffith ilk filmi"],["1909","Issız Villa; Buğday Spekülasyonu; İngiliz sinema yasası"],["1912","Keystone (Sennett); Quo Vadis?; Nikkatsu"],["1913","Cabiria; Prag'lı Öğrenci; Chaplin Keystone'da"],["1914","Şarlo doğar; Golem; Strand salonu"],["1915","Bir Ulusun Doğuşu; Triangle"],["1916","Hoşgörüsüzlük; Uygarlık"],["1917","UFA kuruldu"],["1919","United Artists; Caligari"],["1922","Hays Office; oyama sona erer"],["1936","Asri Zamanlar"]];
 $('#chrono').innerHTML=C.map(x=>`<li><b class="y">${esc(x[0])}</b><span>${esc(x[1])}</span></li>`).join('');
 
+/* ilkler */
+const IK=[[1, "Hareketli resimlerle para kazanan ilk kişi", "Émile Reynaud (Optik Tiyatro)", "1892"], [1, "İlk fotoğraf", "Niépce", "1822"], [1, "Çoğaltılabilir fotoğraf: negatif-pozitif yöntemi", "Talbot", "1839"], [1, "Film makarasının mucidi", "George Eastman (Kodak)", "1880'ler"], [1, "Selüloit filmin patenti", "Hannibal Goodwin", "1887"], [1, "Hareketi tek kamerayla kaydeden ilk kişi", "Étienne-Jules Marey", "1882"], [1, "ABD'de selüloite kaydedilen ilk film (yakın çekim)", "Fred Ott'un Aksırığı (Dickson/Edison)", "1889"], [1, "Ekrandaki ilk yakın çekim öpücük, ilk ahlaki tepki", "May Irwin ile John Rice'ın Öpücüğü", "1895"], [1, "Lumière'den önce ücretli gösterim (Almanya'da ilk)", "Skladanowsky kardeşler (Bioskop)", "1 Kas 1895"], [1, "“İlk” sinema gösterisi kabul edilen", "Lumière'ler, Grand Café", "28 Ara 1895"], [1, "Sinemanın ilk komedisi, ilk gülüt", "Bahçıvanın Sulanışı (Lumière)", "1895"], [2, "ABD'nin ilk yapım şirketi", "American Mutoscope (Dickson)", "1890'lar"], [2, "ABD'deki ilk sinema salonu", "Electric, Los Angeles", "1902"], [2, "İlk büyük, lüks sinema salonu", "Strand, Broadway", "1914"], [2, "İlk sinema tekeli", "Motion Picture Patents Company", "1908"], [2, "Dünyanın ilk haftalık haber filmi", "Pathé Journal (Pathé)", "1900'ler"], [2, "Dünyanın ilk haber filmleri (at ve kürek yarışları)", "Birt Acres", "1895"], [2, "İngiltere'de gösterilen ilk yerli film", "R. W. Paul, Dover'da Deniz Fırtınası", "1896"], [2, "Bindirme patenti ve belki ilk kurgu uygulaması", "George A. Smith (Brighton)", "1897 / 1900"], [2, "İlk paralel kesme", "Williamson, Çin Misyonerliğine Saldırı", "1900"], [2, "İlk sinema kitabı", "Cecil Hepworth", "1897"], [2, "Sinemaya yasal düzenleme getiren ilk ülke", "İngiltere (Sinema Filmleri Yasası)", "1909"], [2, "“Vamp” geleneğini başlatan yıldız", "Asta Nielsen (Danimarka)", "1910'lar"], [2, "Sinemanın ilk yaratıcı sanatçısı, ilk “yönetmen”", "Georges Méliès", "1896+"], [2, "Fransa'nın ilk film stüdyosu", "Méliès'in camlı stüdyosu", "1896–97"], [2, "İlk “renkli” filmler (kare kare elle boyama)", "Méliès", "1900'ler"], [2, "Tiyatro geleneğini sinemaya taşıyan ilk sinemacı", "Méliès", "1900'ler"], [2, "“Sanat filmi” teriminin kaynağı", "Film d'Art, Dük Dö Giz'e Suikast", "1908"], [3, "İlk Amerikalı sinema sanatçısı, kurgunun atası", "Edwin S. Porter", "1902–03"], [3, "Western türünün öncüsü", "Büyük Tren Soygunu (Porter)", "1903"], [3, "İlk karşıt kurgu", "Sabıkalı (Porter)", "1905"], [3, "Kavramsal kurgunun ilk örneği (tek gözlü Adalet)", "Kleptoman (Porter)", "1905"], [3, "İtalyan görkemli tarihî filmlerinin başlangıcı", "Roma'nın Fethi (Alberini)", "1905"], [3, "İlk yapımcı-yönetmen örneği", "Thomas Ince", "1910'lar"], [3, "Paket anlaşmayı (block booking) ilk uygulayan", "Paramount", "1910'lar"], [3, "Sinemanın ilk ustası", "D. W. Griffith", "1908+"], [3, "İlk “son an kurtuluşu”", "Issız Villa (Griffith)", "1909"], [3, "Gangster filminin ilk örneği", "Domuz Çıkmazı Serserileri (Griffith)", "1912"], [3, "Griffith'in ilk uzun filmi", "Bethulia'lı Judith", "1913"], [3, "Kara film ve psikolojik gerilimin ilk örnekleri", "Kaçış ve Vicdan Azabı (Griffith)", "1915"], [3, "Sinema tarihinin ilk gece çekimleri", "Griffith (Bir Ulusun Doğuşu)", "1915"], [3, "Kamera hareketini duygusal etki için kullanan ilk yönetmen", "D. W. Griffith", "1910'lar"], [4, "Krema pastayı ilk fırlatan", "Mabel Normand (Sennett)", "1910'lar"], [4, "Şarlo kostümünün ilk görünüşü", "Venedik'te Yumurcakların Otomobil Yarışı", "1914"], [4, "Chaplin'in ilk yönettiği film", "Yağmura Yakalanmış", "1914"], [4, "Chaplin'in ilk uzun filmi", "Yumurcak", "1921"], [4, "Chaplin'in ilk sesli filmleri", "Şehir Işıkları ve Asri Zamanlar", "1931 / 1936"], [5, "Dışavurumcu eğilimin ilk örneklerinden", "Golem (Galeen ve Wegener)", "1914"], [5, "“Ben” ve ikizlik temasının habercisi", "Prag'lı Öğrenci (Stellan Rye)", "1913"]];
+let ikw=0;const ikf=$('#ikf');ikf.innerHTML=[[0,"Tümü"],[1,"Hafta 1"],[2,"Hafta 2"],[3,"Hafta 3"],[4,"Hafta 4"],[5,"Hafta 5"]].map(x=>`<button type="button" data-w="${x[0]}" aria-pressed="${x[0]===0}">${x[1]}</button>`).join('');
+function ikRender(){const r=IK.filter(x=>!ikw||x[0]===ikw);$('#iktab tbody').innerHTML=r.map(x=>`<tr><td>${esc(x[1])}<span class="w">H${x[0]}</span></td><td>${esc(x[2])}</td><td>${esc(x[3])}</td></tr>`).join('');$('#ikc').textContent=r.length+' “ilk”'}
+ikf.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;ikw=+b.dataset.w;$$('#ikf button').forEach(x=>x.setAttribute('aria-pressed',x===b));ikRender()});
+$('#ezber').addEventListener('click',e=>{const on=$('#iktab').classList.toggle('hid');e.currentTarget.setAttribute('aria-pressed',on);e.currentTarget.textContent='Ezber modu: '+(on?'açık':'kapalı');$$('#iktab tr.rev').forEach(r=>r.classList.remove('rev'))});
+$('#iktab').addEventListener('click',e=>{const r=e.target.closest('tbody tr');if(r&&$('#iktab').classList.contains('hid'))r.classList.toggle('rev')});
+ikRender();
+const IKQ=IK.map(x=>{const pool=[...new Set(IK.filter(y=>y[2]!==x[2]).map(y=>y[2]))].sort(()=>Math.random()-.5).slice(0,3);const o=[...pool,x[2]].sort(()=>Math.random()-.5);return [x[0],"Neyin ilki? "+x[1],o,o.indexOf(x[2]),x[2]+" ("+x[3]+")."]});
 /* questions */
 const MC=[
 [1,"Kitaba göre sinemanın “büyü” olarak adlandırılan temel niteliği hangisidir?",["Ses ile görüntünün eşzamanlı olması","Yanılsama yaratma niteliği","Renkli görüntü üretmesi","Tiyatroya benzemesi"],1,"Hareket ve derinlik yanılsaması sinemayı sinema yapar."],
@@ -751,20 +601,20 @@ const OP=[
 let tab='mc',wk=0,order=null,st={};
 const WF=[[0,"Tümü"],[1,"Hafta 1"],[2,"Hafta 2"],[3,"Hafta 3"],[4,"Hafta 4"],[5,"Hafta 5"]];
 $('#wf').innerHTML=WF.map(x=>`<button type="button" data-w="${x[0]}" aria-pressed="${x[0]===0}">${x[1]}</button>`).join('');
-const data=()=>tab==='mc'?MC:tab==='tf'?TF:OP;
+const isMC=()=>tab==='mc'||tab==='ik';const data=()=>tab==='mc'?MC:tab==='ik'?IKQ:tab==='tf'?TF:OP;
 function list(){const d=data().map((x,i)=>[x,i]).filter(([x])=>!wk||x[0]===wk);if(order)d.sort((a,b)=>order[a[1]]-order[b[1]]);return d}
 function score(){const d=list(),ans=d.filter(([,i])=>st[tab+i]!==undefined);
 if(tab==='op'){const tot=d.reduce((s,[x])=>s+x[2].length,0),got=d.reduce((s,[x,i])=>s+(st['op'+i]||[]).length,0);$('#score').textContent=`${got} / ${tot}`;$('#scoreLbl').textContent='anahtar madde (öz değerlendirme)';return}
-const ok=ans.filter(([x,i])=>st[tab+i]===(tab==='mc'?x[3]:x[2])).length;$('#score').textContent=`${ok} / ${d.length}`;$('#scoreLbl').textContent=`doğru · ${ans.length} cevaplandı`}
+const ok=ans.filter(([x,i])=>st[tab+i]===(isMC()?x[3]:x[2])).length;$('#score').textContent=`${ok} / ${d.length}`;$('#scoreLbl').textContent=`doğru · ${ans.length} cevaplandı`}
 function render(){const d=list();let h='';
 d.forEach(([x,i],n)=>{const id=tab+i,a=st[id];
-if(tab==='mc'){h+=`<div class="q"><div class="w">Hafta ${x[0]} · Soru ${n+1}</div><div class="qt">${esc(x[1])}</div><div class="opts">${x[2].map((o,j)=>{let c='';if(a!==undefined){if(j===x[3])c='right';else if(j===a)c='wrong'}return `<button type="button" data-q="${i}" data-o="${j}" class="${c}" ${a!==undefined?'disabled':''}>${'ABCD'[j]}) ${esc(o)}</button>`}).join('')}</div><div class="ex ${a!==undefined?'show':''}">${a===x[3]?'<b>Doğru!</b>':'<b class="n">Yanlış.</b> Doğru cevap: '+'ABCD'[x[3]]+'.'} ${esc(x[4])}</div></div>`}
+if(isMC()){h+=`<div class="q"><div class="w">Hafta ${x[0]} · Soru ${n+1}</div><div class="qt">${esc(x[1])}</div><div class="opts">${x[2].map((o,j)=>{let c='';if(a!==undefined){if(j===x[3])c='right';else if(j===a)c='wrong'}return `<button type="button" data-q="${i}" data-o="${j}" class="${c}" ${a!==undefined?'disabled':''}>${'ABCD'[j]}) ${esc(o)}</button>`}).join('')}</div><div class="ex ${a!==undefined?'show':''}">${a===x[3]?'<b>Doğru!</b>':'<b class="n">Yanlış.</b> Doğru cevap: '+'ABCD'[x[3]]+'.'} ${esc(x[4])}</div></div>`}
 else if(tab==='tf'){h+=`<div class="q"><div class="w">Hafta ${x[0]} · ${n+1}</div><div class="qt">${esc(x[1])}</div><div class="opts" style="grid-template-columns:1fr 1fr">${[true,false].map(v=>{let c='';if(a!==undefined){if(v===x[2])c='right';else if(v===a)c='wrong'}return `<button type="button" data-q="${i}" data-v="${v}" class="${c}" ${a!==undefined?'disabled':''}>${v?'Doğru':'Yanlış'}</button>`}).join('')}</div><div class="ex ${a!==undefined?'show':''}">${a===x[2]?'<b>Bildin!</b>':'<b class="n">Olmadı.</b> Cevap: '+(x[2]?'Doğru':'Yanlış')+'.'} ${esc(x[3])}</div></div>`}
 else{const ck=st['op'+i]||[];h+=`<div class="q"><div class="w">Hafta ${x[0]} · Açık uçlu ${n+1}</div><div class="qt">${esc(x[1])}</div><textarea id="ta${i}" placeholder="Önce kendi cevabını yaz…">${esc(st['t'+i]||'')}</textarea><div style="margin-top:10px"><button class="btn" type="button" data-k="${i}" style="color:#fff">${st['s'+i]?'Cevap anahtarını gizle':'Cevap anahtarını aç'}</button></div><div class="key ${st['s'+i]?'show':''}"><div style="font-weight:600;margin-bottom:4px">Cevabında bunlar var mı? İşaretle:</div>${x[2].map((k,j)=>`<label><input type="checkbox" data-c="${i}" data-j="${j}" ${ck.includes(j)?'checked':''}><span>${esc(k)}</span></label>`).join('')}<div class="ma"><b style="font-style:normal">Örnek cevap:</b> ${esc(x[3])}</div></div></div>`}});
 $('#qs').innerHTML=h||'<p class="m">Bu filtrede soru yok.</p>';score()}
 $('#qs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
 if(b.dataset.k!==undefined){const i=b.dataset.k;st['s'+i]=!st['s'+i];render();return}
-const i=+b.dataset.q;if(tab==='mc')st['mc'+i]=+b.dataset.o;else if(tab==='tf')st['tf'+i]=b.dataset.v==='true';render()});
+const i=+b.dataset.q;if(isMC())st[tab+i]=+b.dataset.o;else if(tab==='tf')st['tf'+i]=b.dataset.v==='true';render()});
 $('#qs').addEventListener('change',e=>{const c=e.target;if(c.dataset.c===undefined)return;const i=c.dataset.c,j=+c.dataset.j,a=st['op'+i]||[];st['op'+i]=c.checked?[...a,j]:a.filter(x=>x!==j);score()});
 $('#qs').addEventListener('input',e=>{if(e.target.id.startsWith('ta'))st['t'+e.target.id.slice(2)]=e.target.value});
 $('#tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tab=b.dataset.t;order=null;$$('#tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()});
@@ -782,7 +632,7 @@ function hideNag(){nag.classList.remove('on');setTimeout(()=>{nag.hidden=true},4
 $('#nagX').addEventListener('click',hideNag);$('#nagGo').addEventListener('click',hideNag);
 $('#nagCopy').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('TR150006400000136211752862');b.textContent='Kopyalandı ✓ Teşekkürler!'}catch(_){const r=document.createRange();r.selectNodeContents(nag.querySelector('.ib'));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Seçildi, kopyala'}setTimeout(()=>{b.textContent="IBAN'ı kopyala";hideNag()},1800)});
 const secIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!seen.has(e.target.id)){seen.add(e.target.id);if(seen.size>1)setTimeout(()=>showNag(),1200)}}),{rootMargin:'-45% 0px -50% 0px',threshold:0});
-['h1','h2','h3','h4','h5','zaman','sinav'].forEach(id=>secIO.observe(document.getElementById(id)));
+['ilkler','h1','h2','h3','h4','h5','zaman','sinav'].forEach(id=>secIO.observe(document.getElementById(id)));
 $('#qs').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&(b.dataset.o!==undefined||b.dataset.v!==undefined)&&++answered%5===0)setTimeout(()=>showNag(),1500)});
 setTimeout(()=>showNag(true),40000);setInterval(()=>showNag(),150000);
 /* thanks */
